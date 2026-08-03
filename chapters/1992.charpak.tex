@@ -1,0 +1,60 @@
+
+\chapter{1992: Georges Charpak}
+\label{ch:1992_charpak}
+
+\nobelquote{For his invention and development of particle detectors, in particular the multiwire proportional chamber.}
+
+
+\section{Historical Context}
+By the 1960s, particle physics experiments relied almost entirely on bubble chambers and photographic emulsions for tracking charged particles. These detectors were slow, had limited rate capability, and required laborious manual scanning of photographic film. The advent of higher-energy accelerators with more intense beams demanded faster, electronically readable detectors that could handle millions of events per second. Spark chambers offered some improvement but suffered from long dead-times and high-voltage limitations. A completely new approach was urgently needed to keep pace with the growing energy and intensity of particle beams at CERN and other laboratories. The emerging field of gaseous detectors promised electronic readout, but practical designs for large-area coverage did not yet exist.
+
+\section{The Discovery}
+\discovery{
+\textbf{Multiwire proportional chamber (MWPC):} Charpak replaced the single-wire geometry of traditional proportional counters with an array of parallel anode wires (wire spacing $d \sim \SI{1}{\milli\meter}$) sandwiched between two cathode planes. Each wire acts as an independent proportional counter with its own readout. When a charged particle traverses the chamber, it ionizes the gas; the liberated electrons drift to the nearest anode wire, where they produce an avalanche that induces a fast electrical signal with risetime $< \SI{100}{\nano\second}$.
+
+\begin{itemize}
+\item High rate capability: handles $\sim 10^6$ events per second
+\item Spatial resolution: $\sim \SI{100}{\micro\meter}$ from wire spacing
+\item Fast response: suitable for trigger systems and online event selection
+\item Two-coordinate readout: cathode strips or second wire plane provide orthogonal coordinate
+\item Energy measurement: pulse height proportional to primary ionization ($dE/dx$)
+\item Robust and relatively inexpensive to construct and operate
+\end{itemize}
+}
+
+\section{Methodology}
+\methodology{
+The detector operates in the proportional regime: the applied voltage is high enough for gas multiplication (gain $\sim 10^4$--$10^6$) but low enough to avoid Geiger--M\"uller discharges. The avalanche follows $dN = N \alpha \, dx$, where $\alpha$ is the first Townsend coefficient depending on the electric field and gas composition. Near the wire surface ($r \sim \SI{10}{\micro\meter}$), the field $E(r) \propto 1/r$ accelerates electrons to ionization energies. A carefully chosen gas mixture (typically argon--ethane or argon--carbon dioxide) determines gain stability and prevents photon-mediated breakdown. Space-charge effects from slow positive ions limit the rate and define the dead-time.
+}
+
+\section{Theoretical Understanding}
+The proportional regime relies on the electric field decreasing as $1/r$ from the anode wire, so avalanche multiplication occurs only within a few wire radii. The signal induced on neighboring wires by the drifting ions provides position information through charge interpolation. Pulse height is proportional to primary ionization, enabling energy measurement ($dE/dx$). Track reconstruction uses wire addresses and, in drift chambers, drift-time measurements for improved resolution. The gas gain follows the Diethorn formula $\ln G = V \ln 2 / (\Delta V \ln(b/a))$.
+
+\section{Immediate Impact}
+Charpak's invention revolutionized experimental particle physics. Within a decade, multiwire chambers and their derivatives -- drift chambers, time projection chambers (TPCs), microstrip gas chambers, and gas electron multipliers (GEMs) -- became the backbone of tracking systems at CERN, Fermilab, and SLAC. Experiments that were previously impossible due to rate limitations became routine.
+
+\section{Impact Today}
+\impact{
+\begin{itemize}
+\item LHC tracking: silicon pixels and strips, TPC (ALICE), drift tubes (ATLAS muon spectrometer)
+\item Medical imaging: PET scanners, Compton cameras, hadron therapy verification
+\item Synchrotron beamline detectors for X-ray crystallography and protein structure
+\item Charpak's advocacy: science education programs in developing countries
+\item Homeland security: cargo scanning, radiation portal monitors
+\item Cultural heritage: X-ray imaging of artworks and archaeological artifacts
+\end{itemize}
+}
+
+\section{Legacy}
+Charpak's work transformed experimental particle physics, enabling the discovery of the $W$ and $Z$ bosons, the top quark, and the Higgs boson. He later championed the use of detector technology in medicine and education in the developing world. The MWPC remains the conceptual ancestor of every modern particle tracking detector.
+
+\section{Further Reading}
+\begin{enumerate}
+\item G. Charpak et al., \emph{The Use of Multiwire Proportional Counters to Select and Localize Charged Particles}, Nucl. Instrum. Methods, 62, 262 (1968)
+\item G. Charpak, \emph{The Development of the Multiwire Proportional Chamber}, Rev. Mod. Phys., 65, 523 (1993)
+\item F. Sauli, \emph{Principles of Operation of Multiwire Proportional and Drift Chambers}, in \emph{Experimental Techniques in High-Energy Physics}, Addison-Wesley (1987)
+\item G. Charpak and F. Sauli, \emph{Multiwire Proportional Chambers and Drift Chambers}, Nucl. Instrum. Methods, 162, 405 (1979)
+\item W. Blum, W. Riegler, and L. Rolandi, \emph{Particle Detection with Drift Chambers}, 2nd ed., Springer (2008)
+\end{enumerate}
+
+\endinput

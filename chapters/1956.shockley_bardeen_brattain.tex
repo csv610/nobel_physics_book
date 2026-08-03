@@ -1,0 +1,60 @@
+
+\chapter{1956: William Shockley, John Bardeen, and Walter Brattain}
+\label{ch:1956_shockley_bardeen_brattain}
+
+\nobelquote{For their researches on semiconductors and their discovery of the transistor effect.}
+
+
+\section{Historical Context: The Semiconductor Frontier}
+\label{sec:transistor_context}
+
+By the 1940s, vacuum tubes served as the active components in all electronic devices --- amplifiers, switches, oscillators. But tubes were bulky, power-hungry, fragile, and generated enormous heat. Semiconductor research, driven by the needs of radar detectors during World War II, had produced silicon and germanium crystal rectifiers (diodes) with superior high-frequency performance. The Bell Telephone Laboratories, recognizing that a solid-state amplifier could revolutionize communication, assembled a team led by Shockley to pursue this goal.
+
+\section{The Point-Contact Transistor (1947)}
+\label{sec:transistor_discovery}
+
+Bardeen and Brattain, working on the surface physics of germanium, made the breakthrough on December 16, 1947. They placed two closely spaced gold contacts on a sliver of n-type germanium, with a thin oxide layer under one contact. A small positive voltage on one contact (the emitter) dramatically increased the current flowing from the second contact (the collector) to the base --- current amplification had been achieved. On December 23, they demonstrated the first working transistor to Bell Labs management with an audible output.
+
+\discovery{\textbf{Transistor effect}: A small current injected into the emitter (base region) controls a much larger current flowing from collector to emitter. The current gain $\beta = I_C/I_B$ can exceed 100. This occurs because minority carriers (holes in n-type material) injected from the emitter diffuse across the base region and are swept into the collector. The transistor is a solid-state amplifier --- no vacuum, no heated filament, no warm-up time, and orders of magnitude smaller and more reliable than vacuum tubes.}
+
+\section{Shockley's Junction Transistor (1948)}
+\label{sec:transistor_junction}
+
+Shockley, dissatisfied with the fragile and hard-to-manufacture point-contact design, developed the theory of the bipolar junction transistor (BJT) in early 1948. His concept replaced the point contacts with a sandwich of three semiconductor layers: $npn$ or $pnp$. The central layer (base) is thin and lightly doped; the outer layers are the emitter and collector. Current flow is by diffusion of minority carriers through the base, and the device is a true analogue of the vacuum tube triode.
+
+\methodology{In an $npn$ transistor, the emitter--base junction is forward-biased, injecting electrons into the base. The base--collector junction is reverse-biased, sweeping electrons into the collector. The collector current $I_C \approx I_S e^{V_{BE}/V_T}$, and the base current is $I_B = I_C/\beta$. Key parameters: $\beta$ (current gain), $f_T$ (transition frequency), $V_{CE,\text{sat}}$ (saturation voltage). The BJT became the dominant transistor technology for two decades.}
+
+\section{Immediate Impact}
+\label{sec:transistor_immediate}
+
+The transistor was announced in June 1948, but initial reception was muted --- the point-contact device was fragile and noisy. Shockley's junction transistor, demonstrated in 1950 and commercialized in 1951, proved reliable and mass-producible. Transistors replaced vacuum tubes in hearing aids (1952), radios (1954), and computers (IBM 608, 1957). The first integrated circuit (Kilby, 1958; Noyce, 1959) combined transistors with other components on a single chip.
+
+\section{Impact Today}
+\label{sec:transistor_today}
+
+\impact{
+\begin{itemize}
+\item \textbf{Integrated circuits}: More than $10^{18}$ transistors are manufactured annually --- roughly 100 billion for every person on Earth. Moore's Law drove transistor counts from thousands to billions per chip over six decades
+\item \textbf{Computing}: Every CPU, GPU, memory chip, and microcontroller contains billions of transistors. Modern processors achieve transistor densities exceeding 100 million per square millimeter
+\item \textbf{Communications}: Mobile phones contain billions of transistors in baseband processors, RF front-ends, memory, and display drivers. The internet's routers, switches, and fiber-optic transceivers all depend on transistors
+\item \textbf{Power electronics}: MOSFETs and IGBTs control electric vehicles, renewable energy inverters (solar, wind), power grid converters, and industrial motor drives
+\item \textbf{Bardeen remains unique}: He is the only person to win the Nobel Prize in Physics twice --- for the transistor (1956) and the BCS theory of superconductivity (1972)
+\end{itemize}
+}
+
+\section{Legacy}
+\label{sec:transistor_legacy}
+
+The transistor transformed civilization. It enabled the information age: personal computers, smartphones, the internet, artificial intelligence, space exploration, and medical imaging. Shockley later founded Shockley Semiconductor Laboratory in Palo Alto, whose employees founded Fairchild Semiconductor and Intel, creating Silicon Valley. Bardeen continued his theoretical work at Illinois, contributing to superconductivity (BCS theory) and many-body physics. The transistor's inventors could not have imagined that their discovery would lead to a world where computing power, once housed in rooms full of vacuum tubes, would fit in billions of pockets worldwide.
+
+
+\section{Further Reading}
+\begin{enumerate}
+\item J. Bardeen and W. H. Brattain, \emph{The Transistor, a Semi-Conductor Triode}, Phys. Rev., Vol.~74, p.~230 (1948)
+\item W. Shockley, \emph{The Theory of p-n Junctions in Semiconductors and p-n Junction Transistors}, Bell Syst. Tech. J., Vol.~28, p.~435 (1949)
+\item W. Shockley, \emph{Electrons and Holes in Semiconductors}, D. Van Nostrand (1950)
+\item M. Riordan and L. Hoddeson, \emph{Crystal Fire: The Birth of the Information Age}, W. W. Norton (1997)
+\item S. M. Sze and K. K. Ng, \emph{Physics of Semiconductor Devices}, 3rd ed., Wiley (2007)
+\end{enumerate}
+
+\endinput

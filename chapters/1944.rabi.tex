@@ -1,0 +1,63 @@
+
+\chapter{1944: Isidor Isaac Rabi}
+\label{ch:1944_rabi}
+
+\nobelquote{For his resonance method for recording the magnetic properties of atomic nuclei.}
+
+
+\section{Historical Context}
+\label{sec:rabi_context}
+
+Otto Stern's molecular beam method had made it possible to measure atomic and nuclear magnetic moments, but the deflection technique was limited in precision because it relied on small spatial displacements. Isidor Isaac Rabi, who worked with Stern in Hamburg, recognized that a resonance technique -- sweeping an oscillating magnetic field through the Larmor frequency -- could dramatically improve accuracy by inducing sharp transitions between Zeeman sub-levels.
+
+\section{Discovery}
+\label{sec:rabi_discovery}
+
+\discovery{In 1938 Rabi and collaborators (Millman, Kusch, Zacharias) at Columbia University demonstrated molecular beam magnetic resonance. A beam of \ce{LiCl} molecules passed through an inhomogeneous A magnet (polarizer), a uniform field $B_0$ with a superimposed RF field $B_1\cos\omega t$, then an inhomogeneous B magnet (analyzer). When $\omega$ matched the Larmor frequency $\omega_0 = \gamma B_0$, the RF field induced spin flips that reduced the beam intensity at the detector. The resonance linewidth was transit-time limited, enabling nuclear magnetic moment measurements with parts-in-\num{1e5} precision.}
+
+\section{Methodology}
+\label{sec:rabi_method}
+
+\methodology{The Rabi apparatus used three magnets: A and C (inhomogeneous, Stern--Gerlach type) as polarizer and analyzer; B (highly uniform, $B_0$) in the centre with an RF coil producing $B_1\cos\omega t \perp B_0$. The resonance condition is $h\nu = \Delta E = g_I\mu_N B_0$ where $\mu_N = e\hbar/2m_{\mathrm{p}}$ is the nuclear magneton. By measuring $\nu$ and $B_0$ precisely, Rabi extracted $g_I$ to high accuracy. The Rabi method was later extended by Ramsey's separated oscillatory fields (Nobel 1989), which eliminated Doppler shifts and inhomogeneity broadening.}
+
+\section{Theoretical Understanding}
+\label{sec:rabi_theory}
+
+In the rotating frame at frequency $\omega$, the effective magnetic field is $\mathbf{B}_{\text{eff}} = (B_0 - \omega/\gamma)\hat{z} + B_1\hat{x}$. At resonance $\omega = \gamma B_0$, $\mathbf{B}_{\text{eff}} = B_1\hat{x}$ and the spin precesses about $B_1$, causing a transition from $m_I = +1/2$ to $-1/2$ in the $\pi$-pulse time $t = \pi/(\gamma B_1)$. The spin-flip probability follows $P = \sin^2\bigl[(\gamma B_1 t/2)\sqrt{1 + (\Delta\omega / \gamma B_1)^2}\bigr] / \bigl[1 + (\Delta\omega / \gamma B_1)^2\bigr]$, describing a Lorentzian resonance line whose width is inversely proportional to the transit time through the RF region.
+
+\section{Immediate Impact}
+\label{sec:rabi_immediate}
+
+Rabi's method improved precision of nuclear magnetic moment measurements by orders of magnitude. His group measured moments of the proton, deuteron, and many other nuclei, providing critical data for nuclear structure theory. The method revealed the deuteron's electric quadrupole moment (Kellogg, Millman, Ramsey), proving the nuclear force is not purely central. Rabi received the 1944 Nobel Prize. The technique directly inspired Bloch and Purcell (Nobel 1952 for NMR in bulk matter) and Ramsey (Nobel 1989 for separated oscillatory fields, the basis of atomic clocks).
+
+\section{Impact Today}
+\label{sec:rabi_today}
+
+\impact{
+\begin{itemize}
+\item Magnetic resonance imaging (MRI) generates over \num{5e7} scans annually, providing non-invasive three-dimensional anatomical and functional imaging with superior soft-tissue contrast
+\item NMR spectroscopy determines the three-dimensional structure of proteins and biomolecules in solution, complementing X-ray crystallography and cryo-electron microscopy
+\item Atomic fountain clocks, descendants of Ramsey's separated oscillatory fields, define the SI second with fractional uncertainty below \num{1e-16}
+\item Quantum computers based on nuclear spin qubits in silicon, NV centres in diamond, and trapped ions all manipulate states using Rabi-driven $\pi$ pulses
+\item NMR logging tools measure porosity, permeability, and fluid composition in oil-well boreholes
+\item High-resolution NMR is used in metabolomics and food science to identify and quantify complex mixtures of small molecules in biofluids and food products
+\end{itemize}
+}
+
+\section{Legacy}
+\label{sec:rabi_legacy}
+
+Rabi's invention transformed the measurement of nuclear properties and laid the foundation for magnetic resonance in all its forms -- from condensed-matter NMR to clinical MRI to atomic clocks. The resonance principle extends today to quantum sensing, where NV centres in diamond and other solid-state defects use Rabi oscillations to detect magnetic fields at the nanotesla level with nanometre spatial resolution. His work exemplifies how a precision measurement technique rooted in fundamental quantum mechanics radiates into medicine, metrology, and quantum information.
+
+\section{Further Reading}
+\label{sec:rabi_reading}
+
+\begin{enumerate}
+\item I. I. Rabi, J. R. Zacharias, S. Millman, and P. Kusch, \enquote{A New Method of Measuring Nuclear Magnetic Moment,} \textit{Physical Review} \textbf{53}, 318 (1938).
+\item I. I. Rabi, S. Millman, P. Kusch, and J. R. Zacharias, \enquote{The Molecular Beam Resonance Method for Measuring Nuclear Magnetic Moments,} \textit{Physical Review} \textbf{55}, 526 (1939).
+\item N. F. Ramsey, \enquote{A Molecular Beam Resonance Method with Separated Oscillating Fields,} \textit{Physical Review} \textbf{78}, 695 (1950).
+\item F. Bloch, \enquote{Nuclear Induction,} \textit{Physical Review} \textbf{70}, 460 (1946).
+\item J. S. Rigden, \textit{Rabi: Scientist and Citizen}, Harvard University Press (2000).
+\end{enumerate}
+
+\endinput

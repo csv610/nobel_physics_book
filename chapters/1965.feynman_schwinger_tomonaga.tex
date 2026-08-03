@@ -1,0 +1,67 @@
+
+\chapter{1965: Richard Feynman, Julian Schwinger, and Sin-Itiro Tomonaga}
+\label{ch:1965_feynman_schwinger_tomonaga}
+
+\nobelquote{For their fundamental work in quantum electrodynamics, with deep-ploughing consequences for the physics of elementary particles.}
+
+
+\section{Historical Context: The Divergence Crisis}
+\label{sec:qed_context}
+
+Dirac's quantum theory of radiation (1927) successfully described the emission and absorption of photons by atoms, but it suffered from a profound problem: the self-energy of the electron --- the energy of its own electromagnetic field --- was infinite. Similarly, the vacuum polarization (virtual electron-positron pairs) and the charge renormalization produced infinite corrections. For two decades, these divergences plagued quantum field theory. The experimental discoveries of the Lamb shift and the electron's anomalous magnetic moment in 1947 (Lamb and Kusch, Nobel 1955) demanded finite, calculable predictions, igniting a theoretical race to tame the infinities.
+
+\section{Three Paths to Renormalization}
+\label{sec:qed_programs}
+
+Tomonaga, working in wartime Japan with severely limited international communication, developed a covariant perturbation theory and the concept of renormalization of mass and charge. His ``super-many-time theory'' treated the evolution of the wavefunction on a spacelike surface, ensuring manifest Lorentz covariance. He showed that the infinite self-energy could be absorbed into a redefinition of the physically observed mass.
+
+Schwinger, at Harvard, developed an elegant action-principle formulation of quantum field theory. Using his proper-time method and Green's functions, he renormalized QED systematically. He calculated the electron's anomalous magnetic moment to first order, obtaining $a_e = \alpha/2\pi$ exactly. His approach emphasized mathematical rigor and formal power.
+
+Feynman, at Cornell, took a radically different approach: the path integral formulation, in which a particle takes all possible paths through spacetime, each weighted by $e^{iS/\hbar}$. He introduced the intuitive and powerful Feynman diagrams --- spacetime pictures of particle interactions.
+
+\methodology{Feynman diagrams translate physical processes into mathematical expressions:
+\begin{itemize}
+\item \textbf{Vertices}: The emission or absorption of a photon by an electron ($-ie\gamma^\mu$)
+\item \textbf{Propagators}: Electron propagation $i(\not p + m)/(p^2 - m^2 + i\varepsilon)$, photon propagation $-ig_{\mu\nu}/(k^2 + i\varepsilon)$
+\item \textbf{Loops}: Internal virtual particles create integrals $\int d^4k/(2\pi)^4$ over loop momenta
+\item \textbf{Divergences}: Loop integrals diverge logarithmically, quadratically, etc.
+\item \textbf{Renormalization}: Physical mass $m$ and charge $e$ absorb the infinities via $m_0 = m + \delta m$, $e_0 = e + \delta e$
+\end{itemize}
+These rules made QED calculations tractable: any process could be represented as a sum of diagrams ordered by the number of vertices (the coupling constant $\alpha \approx 1/137$).}
+
+\discovery{\textbf{Renormalization}: All ultraviolet divergences in QED can be consistently absorbed into the experimentally measured mass and charge of the electron. The resulting theory yields finite, precise predictions for all observable quantities. Key results: Lamb shift $\Delta E(2S_{1/2} - 2P_{1/2}) \approx \SI{1057}{\mega\hertz}$, anomalous magnetic moment $a_e = \alpha/2\pi - 0.328(\alpha/\pi)^2 + \dots$, and the running coupling constant $\alpha(Q^2)$. Feynman, Schwinger, and Tomonaga showed that QED is a renormalizable theory, meaning that a finite number of parameters suffice to absorb all divergences. This established the paradigm for all subsequent quantum field theories.}
+
+\section{Immediate Impact}
+\label{sec:qed_immediate}
+
+Freeman Dyson proved the equivalence of the three formulations in 1949 and established the power-counting criteria for renormalizability. QED became the most precisely tested theory in physics. The success of renormalization inspired the development of gauge theories for the weak and strong interactions, culminating in the Standard Model. Feynman diagrams became the universal language of particle physics, used from nuclear structure to condensed matter.
+
+\section{Impact Today}
+\label{sec:qed_today}
+
+\impact{
+\begin{itemize}
+\item The electron anomalous magnetic moment $a_e$ is now measured to 0.24 parts per billion (Harvard, 2008, 2023); the QED prediction matches at $\sim$1 part per billion, including contributions up to $\alpha^5$ ($\sim$\num{13000} Feynman diagrams) --- the most precise agreement between theory and experiment in all of science
+\item The proton radius puzzle (2010): Lamb shift measurements in muonic hydrogen gave a proton charge radius $4\%$ smaller than the CODATA value; resolved in 2019 with new electron scattering and hydrogen spectroscopy measurements, pointing to possible issues in earlier experiments
+\item The running of the fine-structure constant $\alpha(Q^2)$ has been measured at LEP and LHC, testing QED predictions from atomic scales ($\sim$\SI{1}{\mega\electronvolt}) to \SI{100}{\giga\electronvolt}
+\item QED provides the foundation for the Standard Model $\mathrm{SU}(3)_C \times \mathrm{SU}(2)_L \times U(1)_Y$, including the electroweak theory and quantum chromodynamics (QCD)
+\item Lattice QCD calculations of hadron structure, effective field theories, and the renormalization group are direct descendants of the QED renormalization program
+\end{itemize}
+}
+
+\section{Legacy}
+\label{sec:qed_legacy}
+
+Feynman became the most famous physicist of his generation, renowned for his lectures, his bongo drums, and his role on the Challenger commission. Schwinger's later work included source theory, which sought to reformulate QFT without divergences. Tomonaga continued as a leader of Japanese physics. The three founders of renormalization transformed an apparent crisis into the most successful physical theory ever constructed. The techniques they developed --- renormalization, Feynman diagrams, the path integral, and the renormalization group --- remain the essential tools of theoretical physics.
+
+\section{Further Reading}
+\label{sec:qed_refs}
+\begin{enumerate}
+\item Feynman, R. P. (1949). Space-time approach to quantum electrodynamics. \textit{Physical Review}, 76, 769--789.
+\item Schwinger, J. (1948). On quantum-electrodynamics and the magnetic moment of the electron. \textit{Physical Review}, 73, 416--417.
+\item Tomonaga, S. (1946). On a relativistically invariant formulation of the quantum theory of wave fields. \textit{Progress of Theoretical Physics}, 1, 27--42.
+\item Feynman, R. P. (1985). \textit{QED: The Strange Theory of Light and Matter}. Princeton University Press.
+\item Schweber, S. S. (1994). \textit{QED and the Men Who Made It}. Princeton University Press.
+\end{enumerate}
+
+\endinput

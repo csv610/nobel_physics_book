@@ -1,0 +1,115 @@
+% Preamble and common definitions for Nobel Physics book
+% Compatible with xelatex + fontspec + unicode-math
+
+\usepackage{amsmath,amsthm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{siunitx}
+\usepackage{csquotes}
+\usepackage{hyperref}
+\usepackage{cleveref}
+\usepackage{biblatex}
+\usepackage{datetime2}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{tocloft}
+\usepackage{epigraph}
+\usepackage{marginnote}
+\usepackage{geometry}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{multicol}
+\usepackage{float}
+
+% Colors
+\definecolor{nobelblue}{RGB}{0,51,102}
+\definecolor{nobelgold}{RGB}{204,153,0}
+\definecolor{darkgreen}{RGB}{0,100,0}
+
+% Geometry
+\geometry{margin=1in, bindingoffset=0.5in}
+
+% Bibliography
+\addbibresource{../nobel_physics.bib}
+
+% Custom environments
+\newcommand{\nobelquote}[1]{%
+  \bigskip\noindent\textit{#1}\par\bigskip
+}
+
+\newcommand{\discovery}[1]{%
+  \subsection*{Key Discovery}#1\par
+}
+
+\newcommand{\methodology}[1]{%
+  \subsection*{Methodology}#1\par
+}
+
+\newcommand{\impact}[1]{%
+  \subsection*{Impact Today}#1\par
+}
+
+% Body text color
+\AtBeginDocument{\color{nobelblue}}
+
+% Commands
+\newcommand{\nobelyear}[1]{\marginpar{\vspace{-1em}\large\textbf{#1}}\vspace{-0.5em}}
+\newcommand{\laureate}[2]{\marginpar{\vspace{-0.5em}\textit{#1}\\#2}\vspace{-0.5em}}
+
+% Chapter formatting
+\titleformat{\chapter}[display]
+{\normalfont\huge\bfseries\color{nobelblue}}
+{\chaptertitlename\ \thechapter}{20pt}{\Huge}
+\titlespacing*{\chapter}{0pt}{-20pt}{40pt}
+
+% Headers
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LE,RO]{\thepage}
+\fancyhead[LO]{\leftmark}
+\fancyhead[RE]{\rightmark}
+\renewcommand{\headrulewidth}{0.4pt}
+
+% Epigraph
+\setlength{\epigraphwidth}{0.6\textwidth}
+\setlength{\epigraphrule}{0pt}
+
+% TOC depth
+\setcounter{tocdepth}{2}
+\setcounter{secnumdepth}{3}
+
+% Siunitx
+\sisetup{range-phrase = --, range-units = single}
+
+% Mathematical notation shortcuts
+\newcommand{\bra}[1]{\langle #1 |}
+\newcommand{\ket}[1]{| #1 \rangle}
+\newcommand{\braket}[2]{\langle #1 | #2 \rangle}
+\newcommand{\expval}[1]{\langle #1 \rangle}
+\newcommand{\pdv}[2]{\frac{\partial #1}{\partial #2}}
+\newcommand{\dv}[2]{\frac{d #1}{d #2}}
+\newcommand{\laplacian}{\nabla^2}
+\newcommand{\grad}{\nabla}
+\newcommand{\divergence}{\nabla \cdot}
+\newcommand{\curl}{\nabla \times}
+
+% Physical constants
+\newcommand{\hbarbar}{\hbar}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\muzero}{\mu_0}
+\newcommand{\epszero}{\varepsilon_0}
+\newcommand{\clight}{c}
+\newcommand{\planck}{h}
+\newcommand{\boltzmann}{k_B}
+\newcommand{\avogadro}{N_A}
+\newcommand{\eleccharge}{e}
+\newcommand{\elecmass}{m_e}
+\newcommand{\protmass}{m_p}
+\newcommand{\finealpha}{\alpha}
+
+% References
+\newcommand{\nobelref}[1]{\cite{nobel:#1}}
+\newcommand{\originalref}[1]{\cite{original:#1}}
+\newcommand{\reviewref}[1]{\cite{review:#1}}

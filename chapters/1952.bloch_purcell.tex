@@ -1,0 +1,62 @@
+
+\chapter{1952: Felix Bloch and Edward Purcell}
+\label{ch:1952_bloch_purcell}
+
+\nobelquote{For their development of new methods for nuclear magnetic precision measurements and discoveries in connection therewith.}
+
+
+\section{Historical Context: From Molecular Beams to Bulk Matter}
+\label{sec:nmr_context}
+
+In the 1930s, Isidor Rabi developed molecular beam magnetic resonance, earning the 1944 Nobel Prize for measuring nuclear magnetic moments with exquisite precision. However, his technique required beams in vacuum and could not probe matter in bulk. The question remained whether nuclear magnetic resonance could be detected in ordinary solids and liquids. Theoretical estimates suggested the resonance signals would be vanishingly weak, but Bloch at Stanford and Purcell at Harvard independently pursued this challenge.
+
+\section{Discovery of NMR in Condensed Matter (1946)}
+\label{sec:nmr_discovery}
+
+Bloch placed a water sample in a static magnetic field $B_0$ and used a radio-frequency coil to induce transitions between nuclear spin states. He detected the resonance by monitoring the voltage induced in a receiver coil orthogonal to both the static field and the RF coil --- the principle of crossed coils. Purcell, working with Pound and Torrey, placed a paraffin sample inside a resonant cavity and observed the absorption of RF power at the Larmor frequency $\omega_0 = \gamma B_0$, where $\gamma$ is the gyromagnetic ratio.
+
+\discovery{Nuclear magnetic resonance in liquids and solids revealed three key phenomena: the chemical shift $\sigma$, where the local magnetic field at a nucleus is slightly modified by surrounding electrons ($B_{\text{local}} = (1 - \sigma)B_0$); spin--spin coupling ($J$-coupling), where neighboring nuclear spins interact through bonding electrons, splitting resonance lines; and relaxation times $T_1$ (spin--lattice, energy exchange with surroundings) and $T_2$ (spin--spin, dephasing). These discoveries founded NMR spectroscopy.}
+
+\section{Methodology: The Art of RF Detection}
+\label{sec:nmr_method}
+
+\methodology{Bloch's induction method used a probe with three orthogonal coils: the polarizing coil established $B_0$, the transmitter coil applied RF at the Larmor frequency, and the receiver coil detected the precessing nuclear magnetization. Purcell's absorption method placed the sample in a resonant LC circuit and measured the change in RF power absorption at resonance. Both methods required extremely stable magnetic fields (homogeneous to parts in $10^8$) and sensitive RF detection. Bloch introduced the Bloch equations:
+\[
+\frac{d\mathbf{M}}{dt} = \gamma \mathbf{M} \times \mathbf{B} - \frac{M_x\hat{x} + M_y\hat{y}}{T_2} - \frac{(M_z - M_0)\hat{z}}{T_1}
+\]
+which describe the time evolution of nuclear magnetization in the presence of relaxation.}
+
+\section{Immediate Impact}
+\label{sec:nmr_immediate}
+
+NMR rapidly became an indispensable tool in chemistry for identifying molecular structures. The chemical shift and $J$-coupling patterns provided direct information about atomic environments and connectivity. By the 1960s, high-resolution NMR spectrometers were standard equipment in chemistry laboratories. The technique expanded to solids with magic-angle spinning (MAS) and multiple-pulse sequences. Richard Ernst (Nobel 1991) revolutionized NMR with Fourier transform techniques and two-dimensional spectroscopy, enabling protein structure determination at atomic resolution.
+
+\section{Impact Today}
+\label{sec:nmr_today}
+
+\impact{
+\begin{itemize}
+\item Magnetic resonance imaging (MRI): $\sim$\num{50} million scans annually worldwide, \num{50000}+ scanners globally. MRI provides non-invasive, radiation-free anatomical and functional imaging of soft tissues (brain, spine, joints, heart, tumors)
+\item NMR spectroscopy: routine structure determination of proteins (including membrane proteins) at atomic resolution; metabolomics for disease biomarkers; pharmaceutical quality control; food science (fat content, adulteration)
+\item Quantum computing: early demonstrations of NMR quantum computers using spin-$\frac12$ nuclei in molecules; liquid-state and solid-state NMR implementations of quantum gates and algorithms
+\item Oil well logging: NMR well-logging tools measure porosity, permeability, and fluid content of geological formations
+\item Materials science: polymer characterization, porous media (cement, rocks), diffusion measurements, battery electrolyte analysis
+\end{itemize}
+}
+
+\section{Legacy}
+\label{sec:nmr_legacy}
+
+Bloch went on to serve as the first director of CERN (1954--1955) and later returned to Stanford. Purcell wrote the influential textbook ``Electricity and Magnetism'' (Berkeley Physics Course, Vol.~2) and later discovered the $21$-cm hydrogen line in astrophysics (with Ewen, 1951), founding radio astronomy. NMR --- developed further by Ernst (Nobel 1991), W\"uthrich (Nobel 2002), and Mansfield and Lauterbur (Nobel 2003 for MRI) --- remains among the most versatile and impactful techniques in all of science.
+
+
+\section{Further Reading}
+\begin{enumerate}
+\item E. M. Purcell, H. C. Torrey, and R. V. Pound, \emph{Resonance Absorption by Nuclear Magnetic Moments in a Solid}, Phys. Rev., Vol.~69, p.~37 (1946)
+\item F. Bloch, W. W. Hansen, and M. Packard, \emph{Nuclear Induction}, Phys. Rev., Vol.~69, p.~127 (1946)
+\item F. Bloch, \emph{Nuclear Induction}, Phys. Rev., Vol.~70, p.~460 (1946)
+\item A. Abragam, \emph{Principles of Nuclear Magnetism}, Oxford University Press (1961)
+\item R. R. Ernst, G. Bodenhausen, and A. Wokaun, \emph{Principles of Nuclear Magnetic Resonance in One and Two Dimensions}, Oxford University Press (1987)
+\end{enumerate}
+
+\endinput

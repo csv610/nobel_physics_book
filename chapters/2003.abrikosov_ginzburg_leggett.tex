@@ -1,0 +1,61 @@
+
+\chapter{2003: Alexei Abrikosov, Vitaly Ginzburg, and Anthony Leggett}
+\label{ch:2003_abrikosov_ginzburg_leggett}
+
+\nobelquote{For pioneering contributions to the theory of superconductors and superfluids.}
+
+
+\section{Historical Context}
+Superconductivity was discovered by Heike Kamerlingh Onnes in 1911 in Leiden, but a microscopic theory was not developed until the BCS theory of Bardeen, Cooper, and Schrieffer in 1957 (Nobel 1972). BCS described ``type-I'' superconductors that completely expel magnetic fields through the Meissner effect. However, many important superconductors -- including alloys, the later-discovered high-$T_c$ cuprates, and technically important materials like NbTi and Nb$_3$Sn -- behave differently, allowing partial magnetic field penetration in a mixed state. A unified theoretical framework encompassing both types was needed. Separately, the discovery of superfluidity in liquid $^3$He in 1972 (Nobel 1996) revealed a rich landscape of fermionic pairing states that demanded a comprehensive theoretical explanation.
+
+\section{The Discovery}
+\discovery{
+\textbf{Ginzburg -- Ginzburg--Landau theory (1950):}
+Ginzburg and Landau proposed a phenomenological theory where superconductivity is described by a complex order parameter $\psi(\boldsymbol{r})$ with $|\psi|^2$ proportional to the superfluid density. The free energy functional is:
+\[
+F = F_n + \alpha|\psi|^2 + \tfrac{\beta}{2}|\psi|^4 + \tfrac{1}{2m^*}|(-i\hbar\nabla - 2e\boldsymbol{A})\psi|^2 + \tfrac{B^2}{2\mu_0}
+\]
+The dimensionless ratio $\kappa = \lambda/\xi$ of penetration depth $\lambda$ to coherence length $\xi$ classifies superconductors: type I ($\kappa < 1/\sqrt{2}$) or type II ($\kappa > 1/\sqrt{2}$).
+
+\textbf{Abrikosov -- Vortex lattice (1957):}
+For type-II superconductors, Abrikosov solved the GL equations and predicted that magnetic flux penetrates in quantized units $\Phi_0 = h/2e$, forming a periodic lattice of vortices arranged in a triangular pattern. In the mixed state ($H_{c1} < H < H_{c2}$), each vortex carries exactly one flux quantum and has a normal core of radius $\xi$, surrounded by circulating supercurrents.
+
+\textbf{Leggett -- $^3$He pairing theory (1970s):}
+Leggett developed the complete theory of $p$-wave pairing in liquid $^3$He, deriving the order parameter $A_{\mu i}$ for the A, B, and A1 phases. He showed that spin--orbit coupling, dipolar interactions, and magnetic fields determine which phase is stable in different regions of the phase diagram.
+}
+
+\section{Methodology}
+\methodology{
+Ginzburg--Landau theory is a mean-field framework valid near $T_c$, derived from Landau's general theory of second-order phase transitions. The order parameter minimizes $F$, yielding coupled differential equations: $\alpha\psi + \beta|\psi|^2\psi + \frac{1}{2m^*}(-i\hbar\nabla - 2e\boldsymbol{A})^2\psi = 0$ and the supercurrent equation $\boldsymbol{J} = (e\hbar/m^*i)(\psi^*\nabla\psi - \psi\nabla\psi^*) - (4e^2/m^*c)|\psi|^2\boldsymbol{A}$. Abrikosov found the vortex lattice solution by linearizing the GL equation near $H_{c2}$. Leggett used the Gor'kov--Nambu formalism generalized to triplet pairing.
+}
+
+\section{Theoretical Understanding}
+GL theory can be rigorously derived from BCS theory near $T_c$ (Gor'kov, 1959), with $\alpha \propto (T-T_c)$ and $\beta$ related to the pairing interaction. The coherence length $\xi = \hbar/\sqrt{2m^*|\alpha|}$ sets the order-parameter variation scale. The upper critical field $H_{c2} = \Phi_0/2\pi\xi^2$ can exceed $\SI{100}{T}$ for some materials. For $^3$He, the order parameter $A_{\mu i}$ is a $3\times3$ complex matrix, with the A phase being chiral ($A \propto \hat{z}(\hat{x}+i\hat{y})$) and the B phase isotropic ($A \propto R(\hat{n},\theta)$ with rotation $R$).
+
+\section{Immediate Impact}
+Abrikosov's vortex lattice explained the magnetic behavior of alloy superconductors, enabling their use in high-field magnets for MRI, NMR, and particle accelerators. GL theory became the standard tool for analyzing superconductors. Leggett's theory established $^3$He as the model system for unconventional fermionic pairing.
+
+\section{Impact Today}
+\impact{
+\begin{itemize}
+\item High-$T_c$ cuprates: vortex dynamics, d-wave pairing symmetry, pseudogap phase
+\item Topological superconductors: Majorana bound states at vortex cores
+\item Cold atoms: BEC--BCS crossover in ultracold Fermi gases
+\item Neutron stars: $^3$P$_2$ superfluid in neutron star cores, pulsar glitches
+\item Iron-based superconductors: multi-band pairing, $s_\pm$ symmetry
+\end{itemize}
+}
+
+\section{Legacy}
+The Ginzburg--Landau--Abrikosov framework is essential for understanding all superconductors, from conventional alloys to high-$T_c$ cuprates and topological superconductors. Leggett's work on $^3$He connects condensed-matter physics to nuclear and astrophysical systems.
+
+\section{Further Reading}
+\begin{enumerate}
+\item V. L. Ginzburg and L. D. Landau, \emph{On the Theory of Superconductivity}, Zh. Eksp. Teor. Fiz. \textbf{20}, 1064 (1950)
+\item A. A. Abrikosov, \emph{On the Magnetic Properties of Superconductors of the Second Group}, Sov. Phys. JETP \textbf{5}, 1174 (1957)
+\item A. J. Leggett, \emph{A Theoretical Description of the New Phases of Liquid $^3$He}, Rev. Mod. Phys. \textbf{47}, 331 (1975)
+\item J. Bardeen, L. N. Cooper, and J. R. Schrieffer, \emph{Theory of Superconductivity}, Phys. Rev. \textbf{108}, 1175 (1957)
+\item P. G. de Gennes, \emph{Superconductivity of Metals and Alloys}, W.~A. Benjamin (1966)
+\end{enumerate}
+
+\endinput

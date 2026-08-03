@@ -1,0 +1,57 @@
+
+\chapter{1986: Gerd Binnig and Heinrich Rohrer}
+\label{ch:1986_binnig_rohrer}
+
+\nobelquote{For their design of the scanning tunneling microscope.}
+
+
+\section{Historical Context: The Resolution Barrier}
+\label{sec:binnig_rohrer_context}
+
+Since the 17th century, optical microscopes had been limited by the diffraction barrier: Abbe's formula (1873) showed that resolution is limited to $\Delta x \approx \lambda/(2\,\text{NA})$, where $\lambda$ is the wavelength of light. Even with ultraviolet illumination ($\lambda \sim \SI{200}{\nano\meter}$), the best resolution is about \SI{100}{\nano\meter}, far too coarse to image atoms (spacing $\sim \SI{0.2}{\nano\meter}$) or even viruses ($\sim \SI{100}{\nano\meter}$). The resolution barrier could only be breached by using shorter wavelengths, and de Broglie's wave--particle duality (1924) offered a path: accelerated electrons have wavelengths $\lambda = h/p \approx \SI{1.2}{\nano\meter}/\sqrt{V}$ (where $V$ is the accelerating voltage in electronvolts), giving $\lambda \sim \SI{4}{\pico\meter}$ at \SI{100}{\kilo\electronvolt}. An alternative approach is to avoid lenses entirely and use a sharp probe to scan the surface.
+
+\section{The Discovery: The Scanning Tunneling Microscope}
+\label{sec:binnig_rohrer_discovery}
+
+\discovery{A sharp metallic tip (ideally terminated by a single atom) is brought within \SI{1}{\nano\meter} of a conducting surface. A bias voltage ($\sim \SI{1}{\volt}$) drives a tunneling current $I \propto e^{-2\kappa d}$, where $d$ is the tip-surface distance and $\kappa = \sqrt{2m\phi}/\hbar$ depends on the work function. The current changes by an order of magnitude for every \SI{0.1}{\nano\meter} of vertical motion. Scanning the tip in $x$ and $y$ while maintaining constant current maps the surface topography with atomic resolution.}
+
+\section{Methodology: Piezoelectric Scanning}
+\label{sec:binnig_rohrer_method}
+
+\methodology{Binnig and Rohrer's STM uses two key innovations:
+\begin{itemize}
+\item \textbf{Piezoelectric scanning}: A tube piezo provides $x$, $y$, $z$ motion with sub-\SI{0.01}{\nano\meter} precision. The $z$ voltage is controlled by a feedback loop maintaining constant tunneling current.
+\item \textbf{Vibration isolation}: Spring suspension with eddy current damping isolates the \SI{0.1}{\nano\meter} tip-sample gap from building vibrations. The original STM used a stack of metal plates separated by Viton O-rings.
+\end{itemize}}
+
+\section{Immediate Impact: Atomic-Scale Imaging}
+\label{sec:binnig_rohrer_immediate}
+
+The STM provided the first real-space images of atomic structure: the Si(111) $7\times7$ reconstruction (Binnig et al., 1983) -- a puzzle from surface science solved in a single image. The famous "IBM" logo written with 35 xenon atoms on a nickel surface (Eigler and Schweizer, 1990) demonstrated atomic manipulation. The atomic force microscope (AFM, Binnig, Quate, Gerber, 1986) extended atomic-scale imaging to insulators.
+
+\section{Impact Today}
+\label{sec:binnig_rohrer_today}
+
+\impact{
+\begin{itemize}
+\item \textbf{STM/AFM}: Used for atomic-scale spectroscopy (STS, measuring $dI/dV$ to probe the local density of states), single-molecule manipulation (chemical reactions, bond formation), and imaging of superconductors (vortex lattices, Andreev bound states, Majorana zero modes).
+\item \textbf{Cryogenic and high-field STM}: At mK temperatures and in high magnetic fields, STM reveals the superconducting gap, Yu-Shiba-Rusinov bound states, quantum Hall edge states, and fractional charge in the FQHE. These measurements inform the physics of topological quantum matter.
+\item \textbf{In situ and operando microscopy}: Modern microscopes image materials under operating conditions -- catalysis (gas reactions on nanoparticle surfaces), battery cycling (solid-electrolyte interphase formation), corrosion (pitting initiation).
+\end{itemize}
+}
+
+\section{Legacy}
+\label{sec:binnig_rohrer_legacy}
+
+Gerd Binnig (at 40, one of the youngest Nobelists) and Heinrich Rohrer continued at IBM Z\"urich, where the STM was developed. The scanning probe microscope gave humanity the ability to see and manipulate individual atoms -- a capability that would have seemed like science fiction a generation earlier.
+
+\section{Further Reading}
+\begin{enumerate}
+\item Binnig, G., Rohrer, H., Gerber, Ch. \& Weibel, E. (1982). Surface studies by scanning tunneling microscopy. \textit{Physical Review Letters}, 49, 57--61.
+\item Binnig, G., Rohrer, H., Gerber, Ch. \& Weibel, E. (1983). $7\times7$ reconstruction on Si(111) resolved in real space. \textit{Physical Review Letters}, 50, 120--123.
+\item Binnig, G., Quate, C. F. \& Gerber, Ch. (1986). Atomic force microscope. \textit{Physical Review Letters}, 56, 930--933.
+\item Eigler, D. M. \& Schweizer, E. K. (1990). Positioning single atoms with a scanning tunnelling microscope. \textit{Nature}, 344, 524--526.
+\item Chen, C. J. (2008). \textit{Introduction to Scanning Tunneling Microscopy} (2nd ed.). Oxford University Press.
+\end{enumerate}
+
+\endinput

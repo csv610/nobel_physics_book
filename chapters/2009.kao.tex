@@ -1,0 +1,50 @@
+
+\chapter{2009: Charles K. Kao}
+\label{ch:2009_kao}
+
+\nobelquote{For groundbreaking achievements concerning the transmission of light in fibers for optical communication.}
+
+
+\section{Historical Context}
+In the early 1960s, the idea of communicating using light transmitted through glass fibers seemed impractical: the best available optical fibers had losses exceeding $\SI{1000}{\decibel\per\kilo\meter}$, meaning light could not travel more than a few meters before being completely absorbed. The laser had been invented in 1960, providing a suitable light source, but a practical transmission medium did not exist.
+
+\section{The Discovery}
+\discovery{
+Charles Kao and George Hockham published a landmark paper showing that the dominant loss mechanism in glass fibers was not fundamental Rayleigh scattering but rather impurity absorption from transition metal ions (iron, copper, chromium, nickel) and hydroxyl (OH) groups in the glass. They predicted that eliminating these impurities could reduce losses below $\SI{20}{\decibel\per\kilo\meter}$, making long-distance optical communication feasible. In 1970, Corning Glass Works produced the first fiber meeting this target: $\SI{17}{\decibel\per\kilo\meter}$ attenuation at $\SI{850}{\nano\meter}$. Modern single-mode silica fibers achieve $\SI{0.15}{\decibel\per\kilo\meter}$ at $\SI{1550}{\nano\meter}$, approaching the fundamental Rayleigh scattering limit.
+}
+
+\section{Methodology}
+\methodology{
+Kao's theoretical analysis used waveguide optics to separate material absorption from scattering losses. He identified the intrinsic Rayleigh scattering limit $\alpha_R \propto \lambda^{-4}$ as $\sim \SI{1}{\decibel\per\kilo\meter}$ in the infrared and set specific purity targets for fiber fabrication. Optical fibers guide light by total internal reflection in a core (refractive index $n_1$) surrounded by cladding ($n_2 < n_1$); the numerical aperture $\text{NA} = \sqrt{n_1^2 - n_2^2}$ determines the acceptance angle. Single-mode operation requires $V = (2\pi a/\lambda)\text{NA} < 2.405$.
+}
+
+\section{Theoretical Understanding}
+The total fiber attenuation $\alpha_{\text{tot}} = A/\lambda^4 + B + C(\lambda)$ combines Rayleigh scattering ($A/\lambda^4$), impurity absorption ($B$), and infrared absorption ($C(\lambda)$). In silica, the minimum loss window is at $\lambda = \SI{1550}{\nano\meter}$.
+
+\section{Immediate Impact}
+Kao's work launched the fiber-optic communications industry, enabling the global internet.
+
+\section{Impact Today}
+\impact{
+\begin{itemize}
+\item Global internet: $>$5 billion km of fiber deployed, $>$\SI{300}{\tera\bit\per\second} per fiber using WDM
+\item Silicon photonics: integrated optical interconnects, quantum key distribution
+\item Fiber lasers, amplifiers (EDFA), fiber-optic sensors
+\item LiDAR for autonomous vehicles, fiber gyroscopes
+\item Distributed acoustic sensing for infrastructure monitoring
+\end{itemize}
+}
+
+\section{Legacy}
+Fiber optics is one of the most transformative technologies of the information age. Kao's insight that glass purity -- not fundamental physics -- was the barrier to low-loss transmission launched a revolution in global telecommunications.
+
+\section{Further Reading}
+\begin{enumerate}
+\item Kao, K. C. and Hockham, G. A., \emph{Dielectric-Fibre Surface Waveguides for Optical Frequencies}, Proc.\ IEE, 113, 1151 (1966)
+\item Kapron, F. P., Keck, D. B., and Maurer, R. D., \emph{Radiation Losses in Glass Optical Waveguides}, Appl.\ Phys.\ Lett., 17, 423 (1970)
+\item Agrawal, G. P., \emph{Fiber-Optic Communication Systems}, 5th ed., Wiley (2021)
+\item Hecht, J., \emph{City of Light: The Story of Fiber Optics}, Oxford University Press (1999)
+\item Keiser, G., \emph{Optical Fiber Communications}, 5th ed., McGraw-Hill (2013)
+\end{enumerate}
+
+\endinput

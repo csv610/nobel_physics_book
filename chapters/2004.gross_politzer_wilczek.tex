@@ -1,0 +1,64 @@
+
+\chapter{2004: David Gross, David Politzer, and Frank Wilczek}
+\label{ch:2004_gross_politzer_wilczek}
+
+\nobelquote{For the discovery of asymptotic freedom in the theory of the strong interaction.}
+
+
+\section{Historical Context}
+By the late 1960s, the strong nuclear force was described by a complicated collection of meson-exchange models with limited predictive power and no underlying principle. Deep inelastic scattering experiments at the Stanford Linear Accelerator Center (SLAC) in the late 1960s revealed that protons contain point-like constituents (called partons by Feynman), later identified as quarks. The emerging theory of quarks interacting via gluons -- quantum chromodynamics (QCD) -- faced a critical problem: unlike quantum electrodynamics where the coupling weakens at large distances, the strong coupling appeared to grow at large distances, making perturbative calculations apparently impossible except at very short distances. This behavior was hinted at by the phenomenon of Bjorken scaling in deep inelastic scattering.
+
+\section{The Discovery}
+\discovery{
+\textbf{Asymptotic freedom (1973):}
+
+David Gross and his graduate student Frank Wilczek at Princeton, and independently David Politzer at Harvard, calculated the $\beta$-function of non-Abelian gauge theory to one-loop order. They found:
+\[
+\beta(g) = \frac{\partial g}{\partial \ln\mu} = -\frac{11 - 2n_f/3}{16\pi^2} g^3 + \mathcal{O}(g^5)
+\]
+This is {\itshape negative} for $n_f < 16$ quark flavors, unlike QED where $\beta > 0$.
+
+Key implications:
+\begin{itemize}
+\item The strong coupling $\alpha_s(Q^2) = 4\pi/\beta_0\ln(Q^2/\Lambda_{\text{QCD}}^2)$ decreases as $Q^2$ increases
+\item $\Lambda_{\text{QCD}} \sim \SI{200}{\mega\electronvolt}$ marks the scale where coupling becomes strong
+\item At high energies, quarks behave as nearly free particles (Bjorken scaling)
+\item At low energies, confinement binds quarks into hadrons
+\end{itemize}
+}
+
+\section{Methodology}
+\methodology{
+The $\beta$-function is computed from the renormalization of the coupling constant, which receives contributions from loop diagrams: gluon self-energy, quark self-energy (wavefunction renormalization), and quark--gluon vertex corrections. The crucial difference from QED is the gluon self-interaction -- a feature of non-Abelian gauge theories. The gluon loop contributions are proportional to the Casimir operator $C_A = N_c$ (for $SU(N_c)$), while the quark-loop contributions are proportional to $n_f T_F$. The one-loop coefficient $\beta_0 = (11N_c - 2n_f)/3$ captures the competition between these contributions.
+}
+
+\section{Theoretical Understanding}
+Asymptotic freedom implies that at high energies, QCD is a perturbative theory, enabling systematic calculations of scattering cross-sections, jet production, and parton distribution functions. The running coupling $\alpha_s(Q^2)$ has been measured from $\sim \SI{1}{\giga\electronvolt}$ to $\sim \SI{1}{\tera\electronvolt}$, confirming the predicted logarithmic decrease. At low energies, non-perturbative phenomena dominate: confinement binds quarks into colorless hadrons, and chiral symmetry breaking generates approximately $99\%$ of the visible mass in the universe.
+
+\section{Immediate Impact}
+Asymptotic freedom established QCD as the correct theory of the strong interaction. It explained the scaling observed in deep inelastic scattering, predicted the existence of gluons (discovered at DESY in 1979), and provided a theoretical foundation for understanding hadron structure.
+
+\section{Impact Today}
+\impact{
+\begin{itemize}
+\item Lattice QCD: non-perturbative calculation of hadron spectrum, decay constants, $g-2$
+\item Parton distribution functions: global fits for LHC physics
+\item Jets and event shapes: precision tests of QCD, $\alpha_s$ running measured to \SI{1}{\tera\electronvolt}
+\item Axions (Wilczek): solution to strong CP problem, dark matter candidate
+\item Quark--gluon plasma: heavy-ion collisions at RHIC and LHC
+\end{itemize}
+}
+
+\section{Legacy}
+Asymptotic freedom is the cornerstone of our understanding of the strong interaction. It enabled precision tests of QCD at particle colliders and made possible the reliable background predictions essential for discovering the Higgs boson and searching for new physics beyond the Standard Model.
+
+\section{Further Reading}
+\begin{enumerate}
+\item D. J. Gross and F. Wilczek, \emph{Ultraviolet Behavior of Non-Abelian Gauge Theories}, Phys. Rev. Lett. \textbf{30}, 1343 (1973)
+\item H. D. Politzer, \emph{Reliable Perturbative Results for Strong Interactions?}, Phys. Rev. Lett. \textbf{30}, 1346 (1973)
+\item D. J. Gross and F. Wilczek, \emph{Asymptotically Free Gauge Theories. I}, Phys. Rev. D \textbf{8}, 3633 (1973)
+\item H. D. Politzer, \emph{Asymptotic Freedom: An Approach to Strong Interactions}, Phys. Rep. \textbf{14}, 129 (1974)
+\item T. Muta, \emph{Foundations of Quantum Chromodynamics}, 3rd ed., World Scientific (2009)
+\end{enumerate}
+
+\endinput

@@ -1,0 +1,63 @@
+
+\chapter{1911: Wilhelm Wien}
+\label{ch:1911_wien}
+
+\nobelquote{For his discoveries regarding the laws governing the radiation of heat.}
+
+
+\section{Historical Context: The Blackbody Problem}
+By the 1890s, blackbody radiation defied theory. The Stefan--Boltzmann law ($j = \sigma T^4$, 1879--1884) gave total power but not spectral shape. Experiments by Lummer and Pringsheim at the Physikalisch-Technische Reichsanstalt showed a peak shifting with temperature. Wien, at the same institution, attacked the problem using thermodynamics.
+
+\section{Wien's Displacement Law (1893)}
+
+\discovery{By considering a blackbody cavity with a moving piston (Doppler effect for reflected radiation), Wien derived the displacement law:
+\[
+\lambda_{\max} T = b, \quad b \approx \SI{2.898e-3}{\meter\kelvin}.
+\]
+Hotter objects emit at shorter wavelengths: iron glows red ($\SI{800}{\kelvin}$, $\lambda_{\max} \sim \SI{3.6}{\micro\meter}$) and the Sun is yellow ($\SI{5778}{\kelvin}$, $\lambda_{\max} \sim \SI{500}{\nano\meter}$). Lummer and Pringsheim confirmed the law experimentally within months.}
+
+\section{Wien's Distribution Law (1896)}
+
+\methodology{Using the displacement law combined with Maxwell--Boltzmann statistics for molecular radiation, Wien proposed the spectral energy density:
+\[
+u(\lambda, T) = \frac{C_1}{\lambda^5} e^{-C_2/(\lambda T)}.
+\]
+This fitted high-frequency (short-wavelength) data superbly but failed at low frequencies -- the Rayleigh--Jeans law ($u \propto \lambda^{-4} T$) fit the long-wavelength limit but diverged at high frequencies, the ``ultraviolet catastrophe.'' Wien's law also explained why the intensity maximum shifts: differentiating $u/\lambda$ and using the displacement law recovers $\lambda_{\max} T = b$.}
+
+\section{Theoretical Understanding: The Bridge to Planck}
+Wien's exponential form suggested a statistical origin. Planck interpolated between Wien and Rayleigh--Jeans by introducing $h$:
+\[
+u(\nu, T) = \frac{8\pi h\nu^3}{c^3} \frac{1}{e^{h\nu/k_B T} - 1}.
+\]
+For $h\nu \gg k_B T$, Planck reduces to Wien; for $h\nu \ll k_B T$, to Rayleigh--Jeans. Wien's law was the first successful statistical radiation law and the direct precursor to quantum theory.
+
+\section{Immediate Impact}
+Wien's laws were immediately adopted for stellar and furnace thermometry. The distribution law's long-wavelength failure drove Planck to quantization. Wien won the 1911 Nobel Prize, one year before Planck. Lummer and Pringsheim's measurements provided the data that refuted Wien's distribution and confirmed Planck's.
+
+\section{Impact Today}
+
+\impact{
+\begin{itemize}
+\item Infrared thermometry and pyrometry in steel, glass, and semiconductor manufacturing
+\item Stellar temperature determination from blackbody spectra (the Hertzsprung--Russell diagram)
+\item Cosmic microwave background temperature: $T = \SI{2.725}{\kelvin}$ from the Wien peak of the CMB spectrum
+\item Thermal imaging and night-vision systems operating in the \SIrange{8}{14}{\micro\meter} atmospheric window
+\item Climate science: Earth's outgoing longwave radiation follows a $\sim\SI{255}{\kelvin}$ blackbody spectrum
+\item LED and incandescent lighting design: colour temperature correlated to $\lambda_{\max}$ via Wien's law
+\end{itemize}
+}
+
+\section{Legacy}
+Wien's displacement law is the simplest way to estimate temperature of stars and furnaces. Wien also contributed to canal rays, discovering the proton's $e/m$ independently, and to mass spectrometry. The law remains a cornerstone of astrophysics and thermal engineering.
+
+\section{Further Reading}
+
+\begin{enumerate}
+\item W.~Wien, ``Eine neue Beziehung der Strahlung schwarzer K\"orper zum zweiten Hauptsatz der W\"armetheorie,'' \textit{Sitzungsberichte der K\"oniglich Preussischen Akademie der Wissenschaften}, p.~55, 1893.
+\item W.~Wien, ``Ueber die Energieverteilung im Emissionsspektrum eines schwarzen K\"orpers,'' \textit{Annalen der Physik}, vol.~294, p.~662, 1896.
+\item M.~Planck, ``Zur Theorie des Gesetzes der Energieverteilung im Normalspektrum,'' \textit{Verhandlungen der Deutschen Physikalischen Gesellschaft}, vol.~2, p.~237, 1900.
+\item D.~ter Haar, \textit{The Old Quantum Theory}, Pergamon, 1967.
+\item H.~Kangro, \textit{History of Planck's Radiation Law}, Taylor \& Francis, 1976.
+\end{enumerate}
+
+\endinput

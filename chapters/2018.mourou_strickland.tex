@@ -1,0 +1,56 @@
+
+\chapter{2018: G\'erard Mourou and Donna Strickland}
+\label{ch:2018_mourou_strickland}
+
+\nobelquote{For their method of generating high-intensity, ultra-short optical pulses.}
+
+
+\section{Historical Context: The Amplification Threshold}
+\label{sec:cpa_context}
+
+Since the invention of the laser in 1960, physicists sought to generate ever-higher peak powers. A mode-locked laser produces ultrashort pulses ($\sim \SI{100}{\femto\second}$ to $\sim \SI{10}{\pico\second}$) with modest energy ($\sim \SI{1}{\nano\joule}$). Amplifying such a short pulse directly in a laser gain medium causes self-focusing ($n = n_0 + n_2 I$) that damages the medium when the intensity exceeds $\sim \SI{10}{\giga\watt\per\centi\meter\squared}$. This damage threshold set a fundamental limit on peak power: increasing pulse energy inevitably increased peak intensity, destroying the amplifier. Alternative approaches (e.g., exploiting nonlinearities, using larger rods) provided only incremental gains.
+
+\section{The Discovery: Stretch, Amplify, Compress}
+\label{sec:cpa_discovery}
+
+\discovery{An ultrashort laser pulse is stretched in time by a factor of $10^3$--$10^4$ using a pair of diffraction gratings, then amplified in a conventional laser gain medium (Nd:YLF or Nd:glass) to energies of $\sim \SI{1}{\joule}$ or more, then recompressed with a second grating pair to near the original pulse duration. Stretching reduces peak intensity below the damage threshold during amplification; recompression restores the short pulse duration, producing peak powers exceeding $\SI{1}{\tera\watt}$. In their seminal 1985 paper, Mourou and Strickland demonstrated CPA in a Nd:glass laser, achieving $\SI{1.5}{\pico\second}$ pulses with $\SI{1}{\giga\watt}$ peak power. Modern CPA systems reach $\SI{10}{\peta\watt}$ ($10^{16}$\si{\watt}) in $\SI{20}{\femto\second}$ pulses (ELI Beamlines, 2019).}
+
+\section{Methodology: Grating Pair Dispersion}
+\label{sec:cpa_method}
+
+\methodology{A mode-locked oscillator produces seed pulses ($\sim \SI{100}{\femto\second}$, $\sim \SI{10}{\nano\joule}$). These are stretched in a Treacy grating pair: two parallel diffraction gratings separated by distance $L$ introduce a frequency-dependent group delay $\tau(\omega) = \frac{L}{c} \frac{1}{\cos\theta_d}$ where $\theta_d$ is the diffraction angle. Higher frequencies travel a longer path, creating a positively chirped pulse of duration $\sim \SI{1}{\nano\second}$. The stretched pulse is amplified in a Nd:glass or Ti:sapphire regenerative amplifier, then recompressed through a matched grating pair with opposite dispersion. Compression fidelity requires precise dispersion matching; residual third-order dispersion broadens the compressed pulse. Modern CPA systems use acousto-optic programmable dispersive filters (AOPDF, Dazzler) for dispersion control.}
+
+\section{Immediate Impact}
+\label{sec:cpa_immediate}
+
+CPA revolutionized laser physics. It enabled the generation of petawatt-class pulses, opening up relativistic optics where electrons quiver at velocities approaching $c$. CPA is the enabling technology behind laser eye surgery (LASIK, $>$40 million procedures), precision micromachining, nonlinear microscopy, and the generation of attosecond pulses (Nobel Prize 2023). It also made possible laser-based particle acceleration (laser wakefield acceleration, reaching GeV energies over centimeter scales instead of kilometers).
+
+\section{Impact Today}
+\label{sec:cpa_today}
+
+\impact{
+\begin{itemize}
+\item Attosecond science (Nobel 2023): few-cycle CPA pulses generate high harmonics via HHG, producing attosecond ($10^{-18}$\si{\second}) pulses for electron dynamics imaging
+\item Laser wakefield acceleration: CPA-driven plasma accelerators achieve $\SI{1}{\giga\electronvolt}$ to $\SI{10}{\giga\electronvolt}$ electron beams in cm-scale plasmas (BELLA, AWAKE, EuPRAXIA)
+\item High-field physics: petawatt lasers approach the Schwinger limit $E_{\text{crit}} = m_e^2 c^3 / e\hbar \approx \SI{1.3e18}{\volt\per\meter}$ where vacuum pair production begins
+\item Medical applications: LASIK ($>$ 40 million procedures), femtosecond laser cataract surgery, dental ablation, cancer therapy (proton acceleration via laser--plasma interaction)
+\item Industrial: precision micromachining, semiconductor dicing, waveguide writing, surface structuring, and materials processing
+\item Inertial confinement fusion: Omega EP, NIF ARC, and LMJ use CPA beams for fast ignition and shock ignition
+\end{itemize}
+}
+
+\section{Legacy}
+\label{sec:cpa_legacy}
+
+CPA broke the intensity barrier that had limited laser physics for two decades, creating the field of ultrahigh-intensity laser science. Donna Strickland became only the third woman to win the Nobel Prize in Physics (after Marie Curie 1903 and Maria Goeppert Mayer 1963). CPA exemplifies how fundamental physics --- understanding the interplay of dispersion and amplification --- can yield technologies that transform medicine, manufacturing, and our understanding of matter under extreme conditions.
+
+\section{Further Reading}
+\begin{enumerate}
+\item D. Strickland and G. Mourou, \emph{Compression of amplified chirped optical pulses}, Optics Communications, 56, 219 (1985)
+\item P. Maine, D. Strickland, P. Bado, M. Pessot, and G. Mourou, \emph{Generation of ultrahigh peak power pulses by chirped pulse amplification}, IEEE Journal of Quantum Electronics, 24, 398 (1988)
+\item T. Brabec and F. Krausz, \emph{Intense few-cycle laser fields: Frontiers of nonlinear optics}, Reviews of Modern Physics, 72, 545 (2000)
+\item G. A. Mourou, T. Tajima, and S. V. Bulanov, \emph{Optics in the relativistic regime}, Reviews of Modern Physics, 78, 309 (2006)
+\item C. N. Danson, C. Haefner, J. Bromage, \emph{et al.}, \emph{Petawatt and exawatt class lasers worldwide}, High Power Laser Science and Engineering, 7, e54 (2019)
+\end{enumerate}
+
+\endinput

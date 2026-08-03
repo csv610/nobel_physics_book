@@ -1,0 +1,75 @@
+
+\chapter{1974: Martin Ryle and Antony Hewish}
+\label{ch:1974_ryle_hewish}
+
+\nobelquote{For their pioneering research in radio astrophysics: Ryle for his observations and inventions, in particular of the aperture synthesis technique, and Hewish for his decisive role in the discovery of pulsars.}
+
+
+\section{Historical Context: Seeing the Invisible Universe}
+\label{sec:radio_context}
+
+Radio astronomy emerged after World War II, when surplus radar equipment was repurposed for celestial observations. Karl Jansky had detected radio noise from the Milky Way in 1933, and Reber's 1944 maps revealed bright radio sources in Cygnus and Cassiopeia. However, radio telescopes suffered from extremely poor angular resolution compared to optical telescopes because the resolution of a single dish is diffraction-limited to $\theta \approx \lambda/D$. At typical radio wavelengths of \SI{0.1}{\meter} to \SI{10}{\meter}, even a \SI{100}{\meter} dish achieves only $\sim \SI{3}{\milli\radian}$ resolution -- comparable to the naked eye. Cambridge, under Martin Ryle, became the world center for developing interferometric techniques to overcome this limitation.
+
+\section{The Discovery: Two Revolutionary Advances}
+\label{sec:radio_discovery}
+
+Martin Ryle developed the technique of aperture synthesis, systematically combining signals from multiple antennas to synthesize the resolving power of a single large dish. Using the Earth's rotation to change the baseline orientation, a small number of dishes could map a radio source's brightness distribution with resolution equivalent to a telescope spanning hundreds of meters or kilometers.
+
+\discovery{Aperture synthesis: The complex visibility measured by a pair of antennas at baseline $(u,v)$ is the Fourier transform of the sky brightness distribution $I(l,m)$:
+\[
+V(u,v) = \int I(l,m) e^{-2\pi i(ul+vm)} dl\,dm
+\]
+Earth rotation synthesis fills the $u$-$v$ plane as baselines rotate. The maximum angular resolution is $\lambda/B_{\max}$, where $B_{\max}$ is the longest baseline. The Cambridge One-Mile Telescope (1964) and 5-km telescope (1971) produced radio maps rivaling optical images.}
+
+Antony Hewish and his graduate student Jocelyn Bell built a large array (\SI{4.5}{\acre}) at \SI{81.5}{\mega\hertz} to study interplanetary scintillation of quasars. In August 1967, Bell noticed "scruff" on the chart recordings -- regular pulses at \SI{1.337}{\second} intervals, initially dismissed as terrestrial interference.
+
+\section{Methodology: Interferometry and Time-Domain Astronomy}
+\label{sec:radio_method}
+
+\methodology{Ryle's aperture synthesis:
+\begin{enumerate}
+\item \textbf{Interferometry}: Signals from two antennas are cross-correlated, measuring amplitude and phase of the spatial Fourier component at the baseline vector.
+\item \textbf{Earth rotation}: As the Earth rotates, the projected baseline traces out elliptical tracks in the $(u,v)$ plane, sampling the Fourier domain.
+\item \textbf{Image reconstruction}: Inverse Fourier transform of the gridded visibilities produces the sky brightness distribution after deconvolution (CLEAN algorithm) to remove sidelobes.
+\end{enumerate}}
+
+Hewish's array used 2048 dipole antennas arranged in a rectangular grid, connected in phased arrays for multiple beams. The time resolution was \SI{0.1}{\second} -- sufficient to detect the rapid intensity variations of interplanetary scintillation. Bell manually analyzed over \SI{120}{\foot} of chart paper per week, a task that required remarkable diligence and pattern recognition.
+
+\section{Theoretical Understanding: Neutron Stars Confirmed}
+\label{sec:radio_theory}
+
+When the regular pulses were confirmed to be of astrophysical origin, the true nature was uncertain. Suggested explanations ranged from oscillating white dwarfs to extraterrestrial intelligence (the first pulsar was jokingly catalogued as LGM-1, "Little Green Men"). Thomas Gold (1968) proposed that pulsars are rapidly rotating magnetized neutron stars. The lighthouse model explains the regular pulses as emission beamed along the magnetic axis, sweeping past the observer as the star rotates. The observed spindown $\dot{P}$ reflects the loss of rotational energy via magnetic dipole radiation, allowing estimation of the magnetic field $B \propto \sqrt{P\dot{P}}$ and characteristic age $\tau = P/2\dot{P}$.
+
+\section{Immediate Impact: Opening New Windows}
+\label{sec:radio_immediate}
+
+The discovery of pulsars was one of the most unexpected in astronomy. More than 100 pulsars were found within three years, including the Crab pulsar (PSR B0531+21, $P = \SI{33}{\milli\second}$) -- the first to be optically identified, confirming a rotating neutron star within the Crab Nebula. Pulsars provided the first observational test of general relativistic gravitational waves: the Hulse-Taylor binary pulsar (1974, Nobel 1993) showed orbital decay matching the quadrupole formula to within \SI{0.1}{\percent}. Aperture synthesis transformed radio astronomy, with every major radio observatory adopting the technique.
+
+\section{Impact Today: From Interferometry to Gravitational Waves}
+\label{sec:radio_today}
+
+\impact{
+\begin{itemize}
+\item \textbf{Radio interferometry}: The Very Large Array (VLA, 27 antennas), Atacama Large Millimeter/submillimeter Array (ALMA, 66 antennas), and MeerKAT (64 antennas) produce radio images of exquisite sensitivity and resolution. The Square Kilometre Array (SKA) will have collecting area exceeding \SI{1}{\kilo\meter\squared}.
+\item \textbf{Event Horizon Telescope}: A global aperture synthesis array at \SI{1.3}{\milli\meter} resolving the shadows of M87* (2019) and Sagittarius A* (2022) -- the first direct images of black holes.
+\item \textbf{Pulsar timing arrays}: Monitoring millisecond pulsars across decades aims to detect nanohertz gravitational waves from supermassive black hole binaries (NANOGrav, EPTA, PPTA, IPTA).
+\item \textbf{Fundamental physics}: Pulsars test general relativity (strong equivalence principle, gravitational wave damping), probe the neutron star equation of state, and serve as natural clocks for detecting a stochastic gravitational wave background.
+\item \textbf{Fast radio bursts}: Millisecond-duration radio transients of extragalactic origin, discovered in 2007, now numbering thousands. FRB 121102 was localized to a dwarf galaxy; repeating and non-repeating populations suggest multiple progenitor channels.
+\end{itemize}
+}
+
+\section{Legacy}
+\label{sec:radio_legacy}
+
+Jocelyn Bell Burnell's role in the pulsar discovery -- she identified the first four pulsars and contributed crucial analysis -- was controversially omitted from the Nobel Prize. The omission sparked enduring debate about gender bias in scientific recognition, though Bell herself graciously defended the committee's choice. She was later awarded the Special Breakthrough Prize in Fundamental Physics (2018) and donated the full \$3 million prize money to support women and minority physics students. Martin Ryle became an outspoken nuclear disarmament advocate late in life. The 1974 Nobel Prize recognized two transformative radio astronomy techniques that together opened the non-optical universe to detailed investigation.
+
+\section{Further Reading}
+\begin{enumerate}
+\item M. Ryle, \emph{A New Radio Interferometer and Its Application to the Observation of Weak Radio Stars}, Proc. R. Soc. Lond. A, 211, 351 (1952)
+\item A. Hewish, S. J. Bell, J. D. H. Pilkington, P. F. Scott, and R. A. Collins, \emph{Observation of a Rapidly Pulsating Radio Source}, Nature, 217, 709 (1968)
+\item T. Gold, \emph{Rotating Neutron Stars as the Origin of the Pulsating Radio Sources}, Nature, 218, 731 (1968)
+\item A. R. Thompson, J. M. Moran, and G. W. Swenson Jr., \emph{Interferometry and Synthesis in Radio Astronomy}, 3rd ed., Springer (2017)
+\item D. R. Lorimer and M. Kramer, \emph{Handbook of Pulsar Astronomy}, Cambridge University Press (2004)
+\end{enumerate}
+
+\endinput

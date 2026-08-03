@@ -1,0 +1,68 @@
+
+\chapter{1982: Kenneth Wilson}
+\label{ch:1982_wilson}
+
+\nobelquote{For his theory for critical phenomena in connection with phase transitions.}
+
+
+\section{Historical Context: The Universality Puzzle}
+\label{sec:wilson_context}
+
+Near continuous phase transitions -- the critical point of water, the Curie point of a ferromagnet, or the onset of superfluidity -- diverse systems exhibit strikingly similar behavior. The correlation length $\xi$ diverges as a power law $\xi \sim |T - T_c|^{-\nu}$, and thermodynamic quantities follow scaling laws with universal critical exponents. For example, the magnetic susceptibility of a nickel crystal near its Curie temperature obeys the same power law as the density fluctuations of carbon dioxide near its critical point. By the 1960s, Leo Kadanoff had proposed a heuristic block-spin picture (scaling and universality emerge from coarse-graining), but a systematic computational framework remained elusive. The exact solution of the 2D Ising model (Onsager, 1944) showed that the critical exponents were rational numbers ($\beta = 1/8$, $\eta = 1/4$), but extending this to 3D or more complex systems seemed intractable.
+
+\section{The Discovery: The Momentum-Space Renormalization Group}
+\label{sec:wilson_discovery}
+
+Kenneth Wilson, working at Cornell University, developed the renormalization group (RG) as a practical tool for calculating critical exponents and understanding scaling. His key insight was that the partition function could be evaluated by systematically integrating out short-wavelength fluctuations, then rescaling, in an iterative procedure. The mathematical structure of this flow determines whether a system is critical.
+
+\discovery{Wilson's renormalization group provided:
+\begin{itemize}
+\item \textbf{Momentum-space RG}: High-momentum modes ($\Lambda/b < k < \Lambda$) are integrated out, producing an effective Hamiltonian for the remaining low-energy modes. Rescaling restores the original cutoff, defining a flow in Hamiltonian space.
+\item \textbf{Fixed points}: RG flows converge to fixed points describing scale-invariant systems. The Gaussian fixed point ($\phi^4$ interaction irrelevant) describes mean-field criticality; the Wilson-Fisher fixed point (interacting, $d < 4$) describes the Ising universality class.
+\item \textbf{Critical exponents}: The eigenvalues of the linearized RG transformation near the fixed point give the critical exponents $\alpha, \beta, \gamma, \delta, \nu, \eta$ via the scaling relations.
+\item \textbf{Universality classes}: Systems with the same symmetry and dimensionality flow to the same fixed point: Ising ($Z_2$), XY ($U(1)$), Heisenberg ($SU(2)$), percolation, polymers.
+\end{itemize}}
+
+\section{Methodology: The RG Toolkit}
+\label{sec:wilson_method}
+
+\methodology{Wilson's methodological innovations:
+\begin{enumerate}
+\item \textbf{Field-theoretic approach}: The Landau-Ginzburg Hamiltonian $H = \int d^d x [\frac{1}{2}(\nabla\phi)^2 + \frac{1}{2}m^2\phi^2 + \frac{g}{4!}\phi^4]$ is the starting point. The RG transformation integrates out momentum shells $b^{-1}\Lambda < |k| < \Lambda$.
+\item \textbf{Epsilon expansion ($\epsilon = 4-d$)}: Critical exponents are calculated as power series in $\epsilon = 4 - d$, enabling quantitative predictions for $d=3$ (where $\epsilon = 1$). The fixed point coupling $g^* \sim \epsilon$, and exponents like $\nu = 1/2 + \epsilon/12 + O(\epsilon^2)$.
+\item \textbf{Computational implementation}: Wilson pioneered the use of large-scale computing in statistical mechanics, developing Monte Carlo RG methods and numerical solutions of RG equations.
+\end{enumerate}}
+
+\section{Lattice Gauge Theory}
+\label{sec:wilson_lattice}
+
+Wilson's second major contribution was lattice gauge theory (1974). He formulated quantum chromodynamics (QCD) on a discrete spacetime lattice, defining gauge fields on the links between lattice sites. The Wilson loop operator $W(C) = \text{Tr}\,\mathcal{P}e^{i\oint_C A_\mu dx^\mu}$ serves as an order parameter for confinement: the area law $\langle W(C) \rangle \sim e^{-KA}$ signals quark confinement, while the perimeter law $\langle W(C) \rangle \sim e^{-PL}$ indicates deconfinement. This formulation enabled the first-principles calculation of hadron masses, the running coupling $\alpha_s$, and the QCD phase transition using lattice Monte Carlo methods -- one of the most computationally intensive problems in physics.
+
+\section{Impact Today: The RG Unifies Physics}
+\label{sec:wilson_today}
+
+\impact{
+\begin{itemize}
+\item \textbf{Effective field theories}: The RG provides the modern understanding of EFTs: irrelevant operators are suppressed at low energies, relevant operators dominate, and marginal operators run logarithmically. This framework underlies the Standard Model, chiral perturbation theory, and nuclear EFTs.
+\item \textbf{Critical phenomena}: The RG explains universality across phase transitions in superconductors, superfluids, liquid crystals, polymers, percolation, and quantum phase transitions at $T=0$. Experimental measurements of critical exponents in 3D Ising systems ($\nu \approx 0.630$, $\eta \approx 0.036$) match RG calculations.
+\item \textbf{Lattice QCD}: Modern lattice calculations using Wilson's formulation compute hadron masses (proton, neutron, pion) to within \SI{1}{\percent}, the strong coupling constant $\alpha_s(M_Z)$, nucleon form factors, and $g-2$ of the muon. The USQCD consortium, MILC collaboration, and BMW collaboration operate petascale supercomputers for this purpose.
+\item \textbf{Quantum phase transitions}: RG methods applied to quantum systems at zero temperature describe transitions driven by quantum fluctuations rather than thermal ones, relevant to heavy-fermion compounds, high-$T_c$ superconductors, and quantum magnets.
+\item \textbf{Function RG and tensor networks}: Modern RG methods extend beyond Wilson's original framework: the functional RG (fRG) incorporates momentum-dependent interactions, and tensor network RG (TRG, MERA) provides powerful tools for strongly correlated quantum systems.
+\end{itemize}
+}
+
+\section{Legacy}
+\label{sec:wilson_legacy}
+
+Kenneth Wilson was a profoundly original theorist who transformed statistical mechanics and quantum field theory. His RG framework is arguably the most important conceptual advance in theoretical physics since quantum mechanics, providing a language for describing physics at multiple scales. Wilson also championed the use of computers in theoretical physics. His students and postdocs -- including Michael Fisher, John Kogut, Alan Sokal, and Herbert Neuberger -- became leaders in statistical mechanics and lattice field theory. Wilson died in 2013, leaving a legacy that spans phase transitions, particle physics, and computational science.
+
+\section{Further Reading}
+\begin{enumerate}
+\item Wilson, K. G. (1971). Renormalization group and critical phenomena. I. \textit{Physical Review B}, 4, 3174--3183.
+\item Wilson, K. G. \& Kogut, J. (1974). The renormalization group and the $\epsilon$ expansion. \textit{Physics Reports}, 12, 75--199.
+\item Wilson, K. G. (1974). Confinement of quarks. \textit{Physical Review D}, 10, 2445--2459.
+\item Fisher, M. E. (1998). Renormalization group theory: Its basis and formulation in statistical physics. \textit{Reviews of Modern Physics}, 70, 653--681.
+\item Cardy, J. (1996). \textit{Scaling and Renormalization in Statistical Physics}. Cambridge University Press.
+\end{enumerate}
+
+\endinput

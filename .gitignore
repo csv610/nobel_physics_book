@@ -1,0 +1,17 @@
+*.aux
+*.bcf
+*.idx
+*.ilg
+*.ind
+*.lof
+*.log
+*.lot
+*.out
+*.toc
+*.run.xml
+*.bbl
+*.blg
+*.synctex.gz
+*.tex.bak
+*.pdf
+.DS_Store

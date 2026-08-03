@@ -1,0 +1,48 @@
+
+\chapter{1910: Johannes Diderik van der Waals}
+\label{ch:1910_vanderwaals}
+
+\nobelquote{For his work on the equation of state for gases and liquids.}
+
+
+\section{Historical Context}
+
+The ideal gas law $PV = nRT$ (Clapeyron, 1834) described dilute gases accurately but failed for real gases: it could not explain condensation (gas $\to$ liquid), nor account for intermolecular forces. Andrews (1869) measured CO$_2$ isotherms and found the critical point ($T_c = \SI{31}{\celsius}$, $P_c = \SI{73}{\bar}$), but had no theoretical model. Van der Waals produced a unified theory of gases and liquids.
+
+\discovery{van der Waals equation: $(P + a/V_m^2)(V_m - b) = RT$, where $a$ corrects for attractive intermolecular forces and $b$ corrects for finite molecular volume. Critical point from $(\partial P/\partial V)_T = 0$ and $(\partial^2 P/\partial V^2)_T = 0$: $T_c = 8a/27Rb$, $P_c = a/27b^2$, $V_c = 3b$.}
+
+\methodology{Van der Waals derived his equation from a mechanical model: molecules as hard spheres (volume $b = 4 N_A \times \frac{4}{3}\pi r^3$) with long-range attraction (term $a/V_m^2$ proportional to density squared, representing mean-field attraction). He tested it against Andrews's CO$_2$ data and his own measurements on argon and other gases.}
+
+\section{Theoretical Understanding}
+
+The equation is a classical mean-field theory: each molecule feels an average attractive potential $U \propto -\rho = -1/V_m$, giving internal pressure correction $a/V_m^2$. Below $T_c$, the $P$--$V$ isotherm has three real roots (van der Waals loop). Maxwell's equal-area construction replaces the loop with a horizontal tie-line for the liquid--vapor coexistence region. Law of corresponding states: $P_r = f(V_r, T_r)$, where reduced variables $P_r = P/P_c$, $V_r = V/V_c$, $T_r = T/T_c$ -- all substances follow the same equation in reduced form.
+
+\section{Immediate Impact}
+
+The van der Waals equation was the first to explain phase transitions and critical phenomena. It inspired the law of corresponding states (validated for many simple fluids), the Debye--H\"uckel theory of electrolytes, and mean-field theories in magnetism (Weiss, 1907). Kamerlingh Onnes used van der Waals's equation as a guide for liquefying helium (Nobel 1913).
+
+\section{Impact Today}
+\impact{
+\begin{itemize}
+\item Cubic equations of state: Redlich--Kwong (1949), Peng--Robinson (1976), Soave (1972) -- all descend from van der Waals; used in chemical engineering for phase equilibrium, natural gas processing, reservoir simulation
+\item Corresponding states principle: generalized to mixtures, quantum fluids (H$_2$, He), LNG property prediction
+\item Mean-field theory: van der Waals loop appears in superconductivity (Ginzburg--Landau), ferromagnetism, polymer solutions (Flory--Huggins)
+\item Van der Waals forces (London dispersion): basis for adhesion, colloid stability, gecko climbing, Casimir effect
+\item Critical phenomena: scaling laws and universality (Wilson, Nobel 1982) explain why mean-field theory fails near $T_c$
+\end{itemize}
+}
+
+\section{Legacy}
+
+Van der Waals's 1873 doctoral thesis is one of the most influential PhDs in physics. The equation of state and law of corresponding states are taught in every thermodynamics course. Van der Waals forces (attraction, $1/r^6$) are named after him. He established the Dutch school of low-temperature and statistical physics (Onnes, Keesom, Debye).
+
+\section{Further Reading}
+\begin{enumerate}
+\item J.D. van der Waals, \emph{On the Continuity of the Gaseous and Liquid States}, PhD thesis, Leiden (1873); English translation, Dover (1988)
+\item J.S. Rowlinson and F.L. Swinton, \emph{Liquids and Liquid Mixtures}, 3rd ed., Butterworth (1982)
+\item J.C. Maxwell, \emph{On the dynamical evidence of the molecular constitution of bodies}, Nature, 11, 357 (1875)
+\item H.C. Longuet-Higgins and B. Widom, \emph{A rigid sphere model for the melting of argon}, Molecular Physics, 8, 549 (1964)
+\item G. Stell, \emph{The van der Waals equation: A historical and statistical perspective}, Journal of Statistical Physics, 52, 1421 (1988)
+\end{enumerate}
+
+\endinput

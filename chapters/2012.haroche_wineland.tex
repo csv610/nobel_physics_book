@@ -1,0 +1,64 @@
+
+\chapter{2012: Serge Haroche and David Wineland}
+\label{ch:2012_haroche_wineland}
+
+\nobelquote{For ground-breaking experimental methods that enable measuring and manipulation of individual quantum systems.}
+
+
+\section{Historical Context: The Measurement Problem}
+\label{sec:2012_context}
+
+Since the founding of quantum mechanics in the 1920s, physicists debated whether its strange predictions -- superposition, entanglement, wave--particle duality -- applied to individual particles or only to statistical ensembles. The Copenhagen interpretation held that quantum mechanics was complete for individual systems, but direct experimental access to single atoms, photons, or ions seemed impossible. The $\mathrm{Stern}$--Gerlach experiment (1922) and subsequent tests probed ensembles. By the 1970s, advances in laser cooling, atomic beams, and microwave technology began to open the possibility of isolating and controlling individual quantum systems, allowing direct tests of quantum postulates at the single-particle level.
+
+\section{The Discovery: Control of Individual Quantum Systems}
+\label{sec:2012_discovery}
+
+\discovery{\textbf{Haroche -- cavity QED}: Placed Rydberg atoms (high principal quantum number $n \sim 50$) inside a superconducting microwave cavity with quality factor $Q \sim 10^9$, achieving photon storage times exceeding a second. Observed discrete Fock states $\ket{n}$, quantum jumps, and the progressive decoherence of "Schr\"odinger cat" states -- superpositions of coherent fields with opposite phases. Demonstrated quantum non-demolition (QND) photon counting by measuring the phase shift imparted on atoms by the cavity field without destroying the photons.}
+
+\discovery{\textbf{Wineland -- trapped ions}: Confined single $\ce{^9Be+}$ and $\ce{^25Mg+}$ ions in a Paul trap (radio-frequency quadrupole field) and laser-cooled them to the motional ground state. Used the internal hyperfine or Zeeman states as a qubit and the harmonic oscillator motion as a quantum bus. Implemented the Cirac--Zoller proposal (1995) for quantum logic gates, demonstrating single- and two-qubit gates, quantum teleportation of an ion state, quantum error correction, and quantum simulation of Ising models with up to tens of ions.}
+
+\section{Methodology}
+\label{sec:2012_method}
+
+\methodology{\textbf{Haroche -- cavity QED}: Rubidium atoms excited to Rydberg states ($n \sim 50$) via laser pulses; atoms passed through a Fabry--P\'erot cavity of niobium (superconducting at \SI{0.8}{\kelvin}) with mirror reflectivity $> \SI{99.999}{\%}$; field probed via Ramsey interferometry with two displaced coherent states; quantum state tomography via atomic state measurement after controlled interaction.
+
+\textbf{Wineland -- ion traps}: $\ce{^9Be+}$ ions produced by ablation or oven; trapped in rf Paul trap with $\sim \SI{100}{\mega\hertz}$ drive; Doppler cooling on the $\SI{313}{\nano\meter}$ transition to $\sim \SI{1}{\milli\kelvin}$; resolved sideband cooling to vibrational ground state; qubit states $\ket{\downarrow} \equiv \ket{F=1, m_F=-1}$, $\ket{\uparrow} \equiv \ket{F=2, m_F=-2}$; state detection via resonance fluorescence with $> \SI{99.9}{\%}$ fidelity.}
+
+\section{Theoretical Understanding}
+\label{sec:2012_theory}
+
+The Jaynes--Cummings model ($H = \hbar\omega_a a^\dagger a + \hbar\omega_\sigma \sigma_z/2 + \hbar g (a^\dagger\sigma_- + a \sigma_+)$) describes both systems: a two-level atom coupled to a single cavity mode (Haroche) or a trapped ion's internal states coupled to its motional mode (Wineland). For Wineland, the interaction in the Lamb--Dicke regime is $H = \hbar\Omega (\sigma_+ + \sigma_-) \cos(\eta(a + a^\dagger) - \omega t)$, enabling sideband transitions that exchange quantum information between internal and motional states. These systems directly illustrate the quantum theory of measurement, decoherence (environment-induced superselection), and the transition from quantum to classical.
+
+\section{Immediate Impact}
+\label{sec:2012_immediate}
+
+Haroche's experiments provided the first direct observation of the gradual decoherence of a mesoscopic superposition, confirming the environment-induced decoherence theory of Zurek and others. Wineland's trapped-ion gates became the foundation of ion-trap quantum computing, with companies like IonQ, Quantinuum, and Honeywell building multi-qubit processors. Both approaches demonstrated that quantum mechanics governs individual systems, not just ensembles, settling long-standing foundational debates.
+
+\section{Impact Today}
+\label{sec:2012_today}
+
+\impact{
+\begin{itemize}
+\item Quantum computing: trapped ions (IonQ, Quantinuum, Honeywell) achieve $> 99.9\%$ gate fidelities; superconducting qubits (Google, IBM) now exceed 100 qubits
+\item Optical clocks: $\ce{^27Al+}$ and $\ce{^88Sr+}$ clocks reach fractional uncertainties $< 10^{-18}$, redefining the SI second
+\item Quantum simulation of Hubbard models, gauge theories, and spin systems with tens of trapped ions
+\item Tests of fundamental physics: time variation of fundamental constants ($m_e/m_p$, $\alpha$), equivalence principle, searches for ultralight dark matter
+\item Cavity QED extended to circuit QED (superconducting qubits coupled to microwave resonators), now a leading quantum computing platform
+\end{itemize}
+}
+
+\section{Legacy}
+\label{sec:2012_legacy}
+
+Haroche and Wineland opened the era of quantum control, transforming quantum mechanics from a statistical theory to a toolkit for engineering individual quantum states. Their methods -- cavity QED and trapped ions -- are now foundational technologies for quantum computing, precision measurement, and fundamental tests of physics. Their work on decoherence and measurement clarified the quantum-to-classical transition and inspired generations of experimentalists. Wineland's legacy lives on in every trapped-ion quantum processor and optical atomic clock; Haroche's in every circuit QED experiment and every study of decoherence in controlled quantum systems.
+
+\section{Further Reading}
+\begin{enumerate}
+\item Haroche, S. and Raimond, J.-M., \emph{Exploring the Quantum: Atoms, Cavities, and Photons}, Oxford University Press (2006)
+\item Leibfried, D., Blatt, R., Monroe, C., and Wineland, D., \emph{Quantum Dynamics of Single Trapped Ions}, Rev.\ Mod.\ Phys., 75, 281 (2003)
+\item Brune, M. et al., \emph{Observing the Progressive Decoherence of the ``Meter'' in a Quantum Measurement}, Phys.\ Rev.\ Lett., 77, 4887 (1996)
+\item Wineland, D. J. et al., \emph{Quantum State Manipulation of Trapped Atomic Ions}, J.\ Res.\ Natl.\ Inst.\ Stand.\ Technol., 103, 259 (1998)
+\item Nielsen, M. A. and Chuang, I. L., \emph{Quantum Computation and Quantum Information}, 10th Anniversary ed., Cambridge University Press (2010)
+\end{enumerate}
+
+\endinput

@@ -1,0 +1,68 @@
+
+\chapter{1958: Pavel Cherenkov, Ilya Frank, and Igor Tamm}
+\label{ch:1958_cherenkov_frank_tamm}
+
+\nobelquote{For the discovery and the interpretation of the Cherenkov effect.}
+
+
+\section{Historical Context: Luminescence and Nuclear Physics}
+\label{sec:cherenkov_context}
+
+In the early 1930s, physicists studying radioactivity had long observed faint blue light emitted from materials exposed to gamma radiation. The prevailing explanation attributed this light to conventional fluorescence or phosphorescence --- the absorption of gamma rays followed by re-emission at longer wavelengths. Sergei Vavilov, Cherenkov's supervisor at the Lebedev Physical Institute in Moscow, was skeptical of this interpretation and assigned Cherenkov the task of systematically investigating the emission.
+
+\section{Discovery of the Effect (1934)}
+\label{sec:cherenkov_discovery}
+
+Cherenkov, working with radium gamma sources and various liquids, observed a faint bluish glow. Through careful experimentation, he showed that the light was not ordinary fluorescence: it was not quenched by chemical agents that suppress fluorescence (iodine, aniline), it was emitted equally by pure water and organic solvents, it was strongly polarized (with the electric vector parallel to the particle direction), and it had a characteristic angular distribution preferentially forward. The light persisted even after all known fluorescent impurities were eliminated.
+
+\methodology{Cherenkov systematically studied the emission from different liquids (water, alcohol, benzene, acetone) exposed to gamma radiation from \SI{100}{\milli\curie} of radium. He used a visual photometer (adapted from a device for measuring twilight brightness) to measure the spectrum, polarization, and angular distribution. He demonstrated that the effect was not caused by secondary electrons from the walls: a magnetic field sufficient to deflect charged particles did not change the emission intensity, proving it originated from Compton electrons within the liquid.}
+
+\discovery{Cherenkov radiation is the electromagnetic shockwave --- the optical analogue of a sonic boom --- emitted when a charged particle travels through a dielectric medium faster than the speed of light in that medium. The radiation is emitted at a characteristic angle $\theta$ given by:
+\[
+\cos\theta = \frac{c}{nv}
+\]
+where $v$ is the particle velocity, $c$ the speed of light, and $n$ the refractive index. The threshold condition is $\beta = v/c > 1/n$. The spectrum varies as $1/\lambda^2$, giving the characteristic blue color (more blue light than red). The radiation is linearly polarized in the plane containing the particle trajectory and the observation direction.}
+
+\section{Theoretical Understanding: Frank and Tamm (1937)}
+\label{sec:cherenkov_theory}
+
+Frank and Tamm provided the complete classical electrodynamic theory of the effect. Using Maxwell's equations with a moving point charge, they derived the energy radiated per unit path length per unit frequency:
+\[
+\frac{d^2E}{dx\,d\omega} = \frac{q^2\omega}{4\pi\varepsilon_0 c^2} \left(1 - \frac{1}{\beta^2 n(\omega)^2}\right)
+\]
+for $\beta n(\omega) > 1$, and zero otherwise. Their theory explained all observed features: the threshold velocity, angular distribution, spectral dependence, and polarization. Remarkably, the purely classical theory remains fully correct; no quantum corrections are needed for the basic effect.
+
+\section{Immediate Impact}
+\label{sec:cherenkov_immediate}
+
+The theoretical explanation by Frank and Tamm established Cherenkov radiation as a fundamental electrodynamic process and an important tool for particle physics. In the 1940s and 1950s, Cherenkov counters became essential detectors for identifying high-energy particles by their velocity. The development of photomultiplier tubes enabled sensitive detection of the faint Cherenkov light, and the technique became standard at accelerator laboratories worldwide.
+
+\section{Impact Today}
+\label{sec:cherenkov_today}
+
+\impact{
+\begin{itemize}
+\item Ring-imaging Cherenkov detectors (RICH): provide particle identification (separation of pions, kaons, protons) at LHC experiments (LHCb, ALICE), BaBar, Belle II, COMPASS. A conical Cherenkov ring imaged onto a position-sensitive photodetector gives the particle velocity
+\item Neutrino detectors: Super-Kamiokande (50,000 tons of ultra-pure water) detects Cherenkov light from neutrino-induced muons and electrons; IceCube (km$^3$ of Antarctic ice) detects Cherenkov light from cosmic neutrinos; KM3NeT under construction in the Mediterranean
+\item High-energy astrophysics: Imaging Air Cherenkov Telescopes (HESS, MAGIC, VERITAS, CTA) detect gamma rays by the Cherenkov light from relativistic air-shower particles
+\item Medical applications: Cherenkov imaging for real-time radiotherapy dosimetry; Cherenkov emission during radiation therapy can be imaged to verify beam delivery
+\item Particle astrophysics: Pierre Auger Observatory uses Cherenkov fluorescence detectors for ultra-high-energy cosmic rays
+\end{itemize}
+}
+
+\section{Legacy}
+\label{sec:cherenkov_legacy}
+
+Cherenkov, Frank, and Tamm were the first Soviet scientists to win a Nobel Prize (sharing with Igor Tamm, who was also a leading theoretical physicist and later worked on controlled fusion). The Cherenkov effect is a prime example of a fundamental discovery emerging from careful, systematic investigation of an anomaly that conventional wisdom dismissed. The distinctive blue glow of Cherenkov radiation now symbolically represents nuclear and particle physics, visible in the images of reactor cores and in the detectors that probe the most violent processes in the universe.
+
+
+\section{Further Reading}
+\begin{enumerate}
+\item P. A. Cherenkov, \emph{Visible Emission of Clean Liquids by Action of gamma Radiation}, Dokl. Akad. Nauk SSSR, Vol.~2, p.~451 (1934)
+\item I. M. Frank and I. E. Tamm, \emph{Coherent Visible Radiation of Fast Electrons Passing through Matter}, Dokl. Akad. Nauk SSSR, Vol.~14, p.~109 (1937)
+\item J. V. Jelley, \emph{Cerenkov Radiation and Its Applications}, Pergamon Press (1958)
+\item T. A. Bykov and V. P. Zrelov, \emph{Cherenkov Detectors in Particle Physics}, Nucl. Instrum. Methods, Vol.~A, various (2005)
+\item J. A. Beringer et al. (Particle Data Group), \emph{Review of Particle Physics --- Cherenkov Detectors}, Phys. Rev. D, Vol.~86, 010001 (2012)
+\end{enumerate}
+
+\endinput

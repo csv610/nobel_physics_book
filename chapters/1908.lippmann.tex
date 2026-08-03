@@ -1,0 +1,55 @@
+
+\chapter{1908: Gabriel Lippmann}
+\label{ch:1908_lippmann}
+
+\nobelquote{For his method of reproducing colours photographically based on the phenomenon of interference.}
+
+
+\section{Historical Context}
+
+Maxwell produced the first color photograph in 1861 using three color-separation filters of red, green, and blue. Additive and subtractive processes followed, but all required multiple exposures or complex chemical dye layers. A single-exposure method giving direct, permanent color -- ideally without dyes or filters -- remained the holy grail of photography throughout the 19th century.
+
+Lippmann was a physicist of broad interests: he invented the capillary electrometer, the coelostat for astrophysics, and proposed the integral method for three-dimensional photography, a precursor to lenticular imaging.
+
+\section{Interference Color Photography}
+\discovery{Lippmann's method (1891) used a panchromatic emulsion on a glass plate backed by a mercury mirror. Light passed through the emulsion, reflected from the mercury, and formed standing waves with intensity nodes spaced at $\lambda/2$. After development, silver grains formed periodic layers at these nodes, spaced at $\lambda/2n$. Under white light, these layers acted as a Bragg reflector, reconstructing the original wavelengths and reproducing the scene's colors without dyes or filters.}
+
+\section{Experimental Methodology}
+\methodology{Lippmann prepared extremely fine-grain silver bromide emulsions (\SI{\sim 10}{nm} grain) on optically flat glass. The emulsion was exposed through the glass while pressed against a mercury pool. Exposures of \numrange{5}{60} minutes under sunlight were typical. Development produced stratified silver layers with spacing $d = \lambda/2n$, where $n \approx 1.5$ is the emulsion refractive index. Viewing required illumination at normal incidence to avoid angle-dependent color shifts.}
+
+\section{Theoretical Understanding}
+
+Standing-wave interference in a photosensitive medium creates a volume phase grating. Two counterpropagating plane waves produce intensity $I(z) = 2I_0[1 + \cos(4\pi n z / \lambda)]$. Developed silver layers satisfy the Bragg condition $m\lambda = 2nd\sin\theta$. Spectral resolution is $\lambda/\Delta\lambda \approx N$, the number of layers; for \SI{15}{\micro\meter} emulsions with spacing \SI{0.2}{\micro\meter}, $N \approx 75$, giving color purity sufficient for faithful reproduction.
+
+\section{Immediate Impact}
+
+Lippmann won the 1908 Nobel Prize, and the Paris Acad\'emie des Sciences hailed his method as the definitive solution to color photography. However, the \SI{10}{nm} grain required prohibitively slow emulsions (ISO < 1), the mercury mirror made field use impractical, and the viewing-angle dependence restricted display. Commercial color photography followed different paths -- Autochrome (1907), Kodachrome (1935) -- but the physics was correct and conceptually profound. The 1908 Nobel Prize recognized the fundamental importance of the principle despite its practical limitations.
+
+Lippmann's process is the only color photography method that stores the actual spectrum rather than a three-color approximation, making it of interest for archival spectral imaging.
+
+\section{Impact Today}
+\impact{
+\begin{itemize}
+\item Holography (Gabor, Nobel 1971) uses the same interference-recording principle with coherent laser light
+\item Reflection (Denisyuk) holograms are direct descendants of the Lippmann recording geometry
+\item Volume Bragg gratings serve as wavelength filters, multiplexers, and holographic data storage media
+\item Photonic crystals produce structural color through periodic sub-wavelength dielectric structures
+\item Lippmann emulsions remain in use for specialized spectroscopic recording of broadband spectra
+\item Standing-wave lithography patterns photoresist at $\lambda/4n$ resolution for nanofabrication
+\end{itemize}
+}
+
+\section{Legacy}
+
+Lippmann never patented his invention, believing fundamental discoveries belonged to humanity. His method was conceptually decades ahead of its technology -- the fine-grain emulsions and long exposures that made it impractical became feasible only with modern materials. The same standing-wave principle reappeared in holography (1948), photonic crystals (1987), and multi-layer interference filters in every optical instrument today.
+
+\section{Further Reading}
+\begin{enumerate}
+\item G. Lippmann, ``La photographie des couleurs,'' \emph{Comptes Rendus}, vol.~112, pp.~274--275, 1891.
+\item G. Lippmann, ``Sur la th\'eorie de la photographie des couleurs,'' \emph{J. Phys. Theor. Appl.}, vol.~3, pp.~97--106, 1894.
+\item D. Gabor, ``A new microscopic principle,'' \emph{Nature}, vol.~161, pp.~777--778, 1948.
+\item Y. N. Denisyuk, ``Photographic reconstruction of the optical properties of an object,'' \emph{Sov. Phys. Dokl.}, vol.~7, pp.~543--545, 1962.
+\item E. Yablonovitch, ``Inhibited spontaneous emission in solid-state physics and electronics,'' \emph{Phys. Rev. Lett.}, vol.~58, pp.~2059--2062, 1987.
+\end{enumerate}
+
+\endinput

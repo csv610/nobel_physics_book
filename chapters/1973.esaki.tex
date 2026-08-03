@@ -1,0 +1,55 @@
+
+\chapter{1973: Leo Esaki}
+\label{ch:1973_esaki}
+
+\nobelquote{For their experimental discoveries regarding tunneling phenomena in semiconductors and superconductors, respectively.}
+
+
+\section{Historical Context: Tunneling as a Quantum Window}
+\label{sec:esaki_context}
+
+Quantum tunneling --- the ability of particles to pass through classically forbidden barriers --- was predicted from the earliest days of quantum mechanics. Fowler and Nordheim (1928) explained field emission from metals, and Gamow (1928) applied tunneling to alpha decay. By the 1950s, tunneling had been observed in metal-insulator-metal junctions, but the experiments were qualitative and irreproducible due to the difficulty of fabricating thin, pinhole-free insulating layers. The semiconductor industry provided the technology for controlled tunneling experiments: heavily doped $p$-$n$ junctions with narrow depletion regions could be fabricated with precision, creating a solid-state platform for studying quantum transport.
+
+\section{The Esaki Tunnel Diode (1958)}
+\label{sec:esaki_discovery}
+
+\discovery{Heavy doping of both $p$ and $n$ sides of a germanium $p$-$n$ junction ($> 10^{19}$ cm$^{-3}$ dopant concentration) produces a depletion region only $\sim \SI{10}{\nano\meter}$ wide --- narrow enough for electrons to tunnel through the energy barrier. The resulting current-voltage characteristic exhibits a region of \textbf{negative differential resistance} (NDR): current decreases as voltage increases, contrary to Ohmic behavior. This is because, as forward bias increases, the filled states on the $n$-side move out of alignment with empty states on the $p$-side, reducing the available tunneling channels.} Esaki's tunnel diode could switch between low-current and high-current states in picoseconds, making it the fastest semiconductor switch of its era.
+
+\section{Methodology: Controlled Degenerate Doping}
+\label{sec:esaki_method}
+
+\methodology{Esaki used antimony (Sb) as donor and gallium (Ga) as acceptor impurities in germanium, introduced during crystal growth. Degenerate doping levels ($N_D, N_A > 10^{19}$ cm$^{-3}$) push the Fermi level into the conduction/valence bands, creating an overlap of $\sim \SI{0.1}{\eV}$ between filled and empty states across the junction. The junction was formed by alloying: a small pellet of indium (acceptor) was placed on $n$-type germanium and heated to $\sim \SI{500}{\celsius}$, forming a $p$-type region upon cooling through diffusion. Current-voltage characteristics were measured point-by-point with analog voltmeters and galvanometers, achieving $\sim \SI{1}{\micro\ampere}$ resolution over a $\SI{10}{\milli\volt}$ to $\SI{500}{\milli\volt}$ range. The peak-to-valley current ratio (PVR) of Esaki's first diodes was $\sim 10:1$ at room temperature.}
+
+\section{Immediate Impact}
+\label{sec:esaki_immediate}
+
+The tunnel diode found applications as the fastest semiconductor switch available, operating at frequencies above $\SI{100}{\giga\hertz}$. It was used in oscillators, amplifiers, and logic circuits in the 1960s, though eventually displaced by the transistor for most applications. More importantly, Esaki's work established tunneling spectroscopy as a tool for probing electronic band structure: the $I$-$V$ characteristic directly maps the joint density of states.
+
+\section{Impact Today}
+\label{sec:esaki_today}
+
+\impact{
+\begin{itemize}
+\item Esaki diodes remain in use for specialized high-frequency oscillators, detectors, and logic circuits up to terahertz frequencies
+\item Resonant tunneling diodes (RTDs) based on quantum wells extend the NDR principle with higher PVR, used in THz oscillators and multi-valued logic
+\item Scanning tunneling microscopy (STM, Binnig and Rohrer, Nobel 1986) uses the tunneling current between a sharp tip and a sample to image surfaces at atomic resolution --- the direct descendant of Esaki's tunneling junction
+\item Tunneling field-effect transistors (TFETs) exploit band-to-band tunneling for sub-60 mV/decade switching, promising ultra-low-power electronics
+\item Tunnel junctions are key components in magnetic tunnel junctions (MTJs) for MRAM and spin-transfer-torque devices
+\end{itemize}
+}
+
+\section{Legacy}
+\label{sec:esaki_legacy}
+
+Esaki's tunnel diode demonstrated that quantum tunneling is not merely a theoretical curiosity but a practical transport mechanism in semiconductor devices. His work established the foundation for quantum transport in solid-state systems, leading to the entire field of semiconductor tunneling devices. Esaki later pioneered semiconductor superlattices and quantum wells (1970), helping launch the field of band-structure engineering.
+
+\section{Further Reading}
+\begin{enumerate}
+\item L. Esaki, \emph{New Phenomenon in Narrow Germanium p-n Junctions}, Phys. Rev., 109, 603 (1958)
+\item L. Esaki and R. Tsu, \emph{Superlattice and Negative Differential Conductivity in Semiconductors}, IBM J. Res. Dev., 14, 61 (1970)
+\item G. Binning and H. Rohrer, \emph{Scanning Tunneling Microscopy}, Helv. Phys. Acta, 55, 726 (1982)
+\item S. M. Sze and K. K. Ng, \emph{Physics of Semiconductor Devices}, 3rd ed., Wiley (2007)
+\item R. Tsu, \emph{Superlattice to Nanoelectronics}, 2nd ed., Elsevier (2011)
+\end{enumerate}
+
+\endinput

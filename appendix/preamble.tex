@@ -1,0 +1,87 @@
+\documentclass[12pt,a4paper,oneside]{book}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{amsmath,amsthm,amssymb}
+\usepackage{siunitx}
+\usepackage{csquotes}
+\usepackage{hyperref}
+\usepackage{cleveref}
+\usepackage{biblatex}
+\usepackage{datetime2}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{tocloft}
+\usepackage{epigraph}
+\usepackage{marginnote}
+\usepackage{geometry}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{multicol}
+\usepackage{float}
+
+% Colors
+\definecolor{nobelblue}{RGB}{0,51,102}
+\definecolor{nobelgold}{RGB}{204,153,0}
+\definecolor{darkgreen}{RGB}{0,100,0}
+
+% Geometry
+\geometry{margin=1in, bindingoffset=0.5in}
+
+% Bibliography
+\addbibresource{../nobel_physics.bib}
+
+% Custom commands (simple LaTeX)
+\newcommand{\nobelquote}[1]{%
+  \bigskip\noindent\textit{#1}\par\bigskip
+}
+
+\newcommand{\discoverybox}[1]{%
+  \subsection*{Key Discovery}#1\par
+}
+
+\newcommand{\methodologybox}[1]{%
+  \subsection*{Methodology}#1\par
+}
+
+\newcommand{\impactbox}[1]{%
+  \subsection*{Impact Today}#1\par
+}
+
+% Commands
+\newcommand{\nobelyear}[1]{\marginpar{\vspace{-1em}\large\textbf{#1}}\vspace{-0.5em}}
+\newcommand{\laureate}[2]{\marginpar{\vspace{-0.5em}\textit{#1}\\#2}\vspace{-0.5em}}
+
+% Chapter formatting
+\titleformat{\chapter}[display]
+{\normalfont\huge\bfseries\color{nobelblue}}
+{\chaptertitlename\ \thechapter}{20pt}{\Huge}
+\titlespacing*{\chapter}{0pt}{-20pt}{40pt}
+
+% Body text color
+\AtBeginDocument{\color{nobelblue}}
+
+% Headers
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LE,RO]{\thepage}
+\fancyhead[LO]{\leftmark}
+\fancyhead[RE]{\rightmark}
+\renewcommand{\headrulewidth}{0.4pt}
+
+% Epigraph
+\setlength{\epigraphwidth}{0.6\textwidth}
+\setlength{\epigraphrule}{0pt}
+
+% TOC depth
+\setcounter{tocdepth}{2}
+\setcounter{secnumdepth}{3}
+
+% Siunitx
+\sisetup{range-phrase = --, range-units = single}
+
+\begin{document}

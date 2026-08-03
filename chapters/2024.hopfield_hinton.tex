@@ -1,0 +1,67 @@
+
+\chapter{2024: John Hopfield and Geoffrey Hinton}
+\label{ch:2024_hopfield_hinton}
+
+\nobelquote{For foundational discoveries and inventions that enable machine learning with artificial neural networks.}
+
+
+\section{Historical Context: The Physics of Computation}
+\label{sec:2024_context}
+
+The idea that physical systems could compute dates back to the earliest days of computing, but a deep connection between statistical physics and neural computation emerged in the 1980s. Physicists like John Hopfield recognized that a network of binary neurons with symmetric connections behaves like a spin glass system -- governed by an energy landscape with multiple minima. This insight brought the tools of statistical mechanics (free energy, Boltzmann distribution, replica theory) to bear on the problem of learning and memory in neural networks. Separately, Geoffrey Hinton approached the problem from cognitive science, seeking to understand how the brain learns, leading to a convergence of physics, computer science, and neuroscience.
+
+\section{The Discoveries}
+\label{sec:2024_discovery}
+
+\discovery{\textbf{Hopfield network (1982)}: A recurrent neural network with symmetric weights $W_{ij} = W_{ji}$ and binary neurons $s_i \in \{\pm 1\}$. The dynamics minimize an energy function $E = -\frac{1}{2}\sum_{ij} W_{ij} s_i s_j + \sum_i \theta_i s_i$, converging to fixed points (attractors) that correspond to stored memories. The network functions as content-addressable memory: given a partial or corrupted input, it converges to the closest stored pattern. The storage capacity scales as $\alpha N$ with $\alpha \approx 0.14N$ for random patterns.}
+
+\discovery{\textbf{Boltzmann machine (Hinton \& Sejnowski, 1985)}: A stochastic generalization of the Hopfield network with hidden units. Update rule uses the Boltzmann distribution $P(s_i = \pm 1) = 1/(1+e^{-\Delta E_i/T})$. Learning via gradient of log-likelihood $\Delta W_{ij} \propto \langle s_i s_j \rangle_{\text{data}} - \langle s_i s_j \rangle_{\text{model}}$, approximated by contrastive divergence.
+
+\textbf{Backpropagation (Rumelhart, Hinton \& Williams, 1986)}: Efficient computation of gradients in multilayer feedforward networks using the chain rule. $\partial E/\partial W_{ij} = \delta_j a_i$ where $\delta_j$ is the backpropagated error. This enabled training of deep networks with multiple hidden layers.
+
+\textbf{Deep belief networks (Hinton, 2006)}: Layer-wise unsupervised pre-training using restricted Boltzmann machines (RBMs), followed by supervised fine-tuning. This breakthrough made deep learning practical, triggering the modern AI revolution.}
+
+\section{Methodology}
+\label{sec:2024_method}
+
+\methodology{Statistical physics of neural networks: The Hopfield model maps onto the infinite-range Ising model with Hamiltonian $H = -\frac{1}{2}\sum_{ij} J_{ij} S_i S_j$. Memories are patterns $\{\xi_i^\mu\}$ stored via Hebb's rule $W_{ij} = \frac{1}{N}\sum_\mu \xi_i^\mu \xi_j^\mu$. The capacity (maximum number of stored patterns before catastrophic forgetting) is derived using replica theory (Amit, Gutfreund, Sompolinsky 1985). The storage limit $\alpha_c = p/N \approx 0.138$ arises when the spin glass phase overwhelms memory retrieval. The Boltzmann machine learning rule follows from the maximum likelihood principle: the gradient of the log-probability $\partial \log P(\mathbf{v})/\partial W_{ij} = \langle s_i s_j \rangle_{\text{data}} - \langle s_i s_j \rangle_{\text{model}}$, where the model expectation requires Gibbs sampling to equilibrium. Backpropagation: $\delta_j^{(l)} = f'(a_j^{(l)}) \sum_k W_{kj}^{(l+1)} \delta_k^{(l+1)}$ where $\delta_j^{(l)}$ is the error at neuron $j$ in layer $l$.}
+
+\section{Theoretical Understanding}
+\label{sec:2024_theory}
+
+Connectionism -- the idea that intelligence emerges from the collective behavior of simple processing units -- is grounded in statistical physics. The Hopfield network showed that memory is an emergent property of a dynamical system with an energy landscape. The Boltzmann machine extended this to probabilistic computation and learning. Backpropagation provides a biologically plausible (though debated) credit assignment mechanism. Deep learning's success derives from hierarchical representations: each layer learns increasingly abstract features. The universal approximation theorem states that a feedforward network with one hidden layer can approximate any continuous function. Modern deep learning relies on scaling: larger networks, more data, and massively parallel hardware (GPUs, TPUs) enable emergent capabilities in large language models and vision systems.
+
+\section{Immediate Impact}
+\label{sec:2024_immediate}
+
+Hopfield's 1982 paper reinvigorated neural network research after Minsky and Papert's Perceptrons (1969) had supposedly killed the field. Hinton's deep belief networks (2006) demonstrated that deep networks could be trained effectively, leading to breakthroughs in speech recognition (Hinton et al., 2012), image classification (Krizhevsky et al., 2012 -- AlexNet), and natural language processing (Word2Vec, sequence-to-sequence models). By 2017, the transformer architecture (Vaswani et al., 2017) revolutionized AI.
+
+\section{Impact Today}
+\label{sec:2024_today}
+
+\impact{
+\begin{itemize}
+\item Large language models: GPT-4, Claude, Llama, Gemini -- transformers with hundreds of billions of parameters trained on Internet-scale data. Capabilities include reasoning, translation, code generation, scientific analysis
+\item Computer vision: CNNs, Vision Transformers (ViT), stable diffusion, DALL-E, Sora -- image classification, segmentation, generation, and video synthesis at human or superhuman level
+\item Scientific AI: AlphaFold (protein folding), GNoME (materials discovery), climate prediction (FourCastNet, GraphCast), particle physics (trigger/analysis at LHC)
+\item Hardware: NVIDIA GPUs (H100, B200), Google TPUs, Apple Neural Engine, neuromorphic chips (Intel Loihi, IBM TrueNorth)
+\item Mathematics: Hopfield network and Boltzmann machine formalism used in combinatorial optimization (TSP, graph partitioning), constraint satisfaction, and probabilistic inference
+\item Societal impact: generative AI, AI safety and alignment, regulation (EU AI Act, US Executive Order), economic transformation and labor market disruption
+\end{itemize}
+}
+
+\section{Legacy}
+\label{sec:2024_legacy}
+
+Hopfield and Hinton transformed our understanding of what computation means, showing that the tools of statistical physics can explain how networks of simple units can learn, remember, and reason. The 2024 Nobel Prize in Physics recognized that neural networks and deep learning now touch every aspect of science and society. Hopfield's energy-based models and Hinton's learning algorithms underpin the AI revolution that is reshaping medicine, science, industry, and daily life -- a remarkable example of how fundamental physics insights can lead to transformative technology.
+
+\section{Further Reading}
+\begin{enumerate}
+\item J. J. Hopfield, \emph{Neural networks and physical systems with emergent collective computational abilities}, Proceedings of the National Academy of Sciences, 79, 2554 (1982)
+\item D. H. Ackley, G. E. Hinton, and T. J. Sejnowski, \emph{A learning algorithm for Boltzmann machines}, Cognitive Science, 9, 147 (1985)
+\item D. E. Rumelhart, G. E. Hinton, and R. J. Williams, \emph{Learning representations by back-propagating errors}, Nature, 323, 533 (1986)
+\item G. E. Hinton, S. Osindero, and Y.-W. Teh, \emph{A fast learning algorithm for deep belief nets}, Neural Computation, 18, 1527 (2006)
+\item D. J. Amit, H. Gutfreund, and H. Sompolinsky, \emph{Storing infinite numbers of patterns in a spin-glass model of neural networks}, Physical Review Letters, 55, 1530 (1985)
+\end{enumerate}
+
+\endinput

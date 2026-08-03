@@ -1,0 +1,58 @@
+
+\chapter{2007: Albert Fert and Peter Grünberg}
+\label{ch:2007_fert_grunberg}
+
+\nobelquote{For the discovery of Giant Magnetoresistance.}
+
+
+\section{Historical Context}
+Magnetoresistance -- the change of electrical resistance in response to an applied magnetic field -- had been known since the 1850s in non-magnetic metals (ordinary magnetoresistance) and later in ferromagnetic materials (anisotropic magnetoresistance, AMR). However, the AMR effect in practical materials at room temperature was only a few percent at most, severely limiting its use in magnetic sensors and read heads for data storage. The development of thin-film deposition techniques in the 1970s and 1980s -- particularly molecular-beam epitaxy (MBE) and magnetron sputtering -- made it possible to fabricate metallic multilayers with atomically precise interfaces and controlled layer thicknesses. This opened the door to studying electron transport in artificial magnetic heterostructures where new physical phenomena could emerge from the interplay between layers.
+
+\section{The Discovery}
+\discovery{
+\textbf{GMR (1988):}
+
+Albert Fert's group at the Universit\'e Paris-Sud in Orsay and Peter Gr\"unberg's group at the Forschungszentrum J\"ulich independently discovered that Fe/Cr multilayers exhibit a huge change in electrical resistance when a magnetic field aligns the magnetization of adjacent ferromagnetic layers. Gr\"unberg observed a magnetoresistance change of about $1.5\%$ in Fe/Cr/Fe trilayers, while Fert's (Fe/Cr)$_n$ superlattices showed $\sim 50\%$ change at low temperatures and $> 20\%$ at room temperature.
+
+\textbf{Mechanism:}
+The resistance is high when the magnetizations of adjacent ferromagnetic layers are antiparallel (due to antiferromagnetic exchange coupling through the chromium spacer) and low when they are parallel. This is explained by the two-current model (Mott, 1936): conduction electrons with spin parallel to the local magnetization scatter less than those with antiparallel spin. For parallel alignment, one spin channel has low resistance and effectively shunts the other. For antiparallel alignment, both spin channels experience strong scattering, giving high total resistance. The effect arises from spin-dependent scattering both at the interfaces between layers and within the bulk of the magnetic layers.
+}
+
+\section{Methodology}
+\methodology{
+Multilayers are grown by MBE or sputtering on single-crystal substrates (MgO, GaAs) or Si wafers with appropriate seed layers to control crystallographic texture. The GMR ratio is defined as $(R_{\text{AP}} - R_{\text{P}})/R_{\text{P}}$. Measurements use four-point probes (typically in the current-in-plane geometry) in a cryostat with magnetic fields up to $\sim \SI{1}{T}$. The effect oscillates with spacer thickness $d_{\text{NM}}$ due to the oscillatory interlayer exchange coupling $J(d) \propto \sin(2k_F d)/d^2$, with the strongest GMR at the first antiferromagnetic coupling peak ($d \sim \SI{1}{\nano\meter}$). Current-perpendicular-to-plane (CPP) geometry gives larger GMR but is harder to fabricate.
+}
+
+\section{Theoretical Understanding}
+In the two-current model, electrical conduction in ferromagnets proceeds through two independent spin channels with conductivities $\sigma_\uparrow = (1+\beta)\sigma_0/2$ and $\sigma_\downarrow = (1-\beta)\sigma_0/2$, where $\beta$ is the spin asymmetry coefficient. The GMR in the current-in-plane (CIP) geometry is described by the resistor network model: alternating FM/NM layers act as spin-dependent resistors in parallel. The spin-diffusion length $\ell_{sf}$ (typically $\sim \SI{10}{\nano\meter}$ for noble metals at room temperature) determines how far spin information propagates. The oscillatory interlayer exchange coupling originates from RKKY-like interactions mediated by conduction electrons in the spacer layer.
+
+\section{Immediate Impact}
+GMR was remarkably rapidly commercialized. IBM introduced the first GMR read head in 1997, launching a revolution in hard-disk storage density that increased areal data density by a factor of over 1000 within a decade. The effect earned Fert and Gr\"unberg the Nobel Prize only 19 years after its discovery, one of the shortest intervals between discovery and Nobel recognition.
+
+\section{Impact Today}
+\impact{
+\begin{itemize}
+\item Hard disk read heads: GMR $\to$ TMR (MgO tunnel barriers) $\to$ $>$\SI{10}{\tera\byte} drives
+\item Spintronics: spin-transfer-torque MRAM, spin Hall effect, spin--orbit torque switching
+\item Magnetic sensors: automotive positioning, biomedical diagnostics, current sensing
+\item Spin caloritronics: spin Seebeck effect, heat-to-spin conversion for energy harvesting
+\item Magnonics: spin-wave logic devices, topological spin textures (skyrmions)
+\item Neuromorphic computing: magnetic tunnel junctions as artificial synapses
+\item Terahertz spintronics: ultrafast spin dynamics for next-generation electronics
+\item Antiferromagnetic spintronics: ultrafast switching without stray fields
+\end{itemize}
+}
+
+\section{Legacy}
+GMR transformed data storage and created the field of spintronics -- electronics that exploit the spin of the electron rather than its charge. Fert and Gr\"unberg's discovery is a textbook example of how fundamental condensed-matter physics can lead to revolutionary technology within a remarkably short time.
+
+\section{Further Reading}
+\begin{enumerate}
+\item M. N. Baibich, J. M. Broto, A. Fert, F. Nguyen Van Dau, F. Petroff, P. Eitenne, G. Creuzet, A. Friederich, and J. Chazelas, \emph{Giant Magnetoresistance of (001)Fe/(001)Cr Magnetic Superlattices}, Phys. Rev. Lett. \textbf{61}, 2472 (1988)
+\item G. Binasch, P. Gr\"unberg, F. Saurenbach, and W. Zinn, \emph{Enhanced Magnetoresistance in Layered Magnetic Structures with Antiferromagnetic Interlayer Exchange}, Phys. Rev. B \textbf{39}, 4828 (1989)
+\item S. S. P. Parkin, N. More, and K. P. Roche, \emph{Oscillations in Exchange Coupling and Magnetoresistance in Metallic Superlattice Structures}, Phys. Rev. Lett. \textbf{64}, 2304 (1990)
+\item J. M. D. Coey, \emph{Magnetism and Magnetic Materials}, Cambridge University Press (2010)
+\item I. Zutic, J. Fabian, and S. Das Sarma, \emph{Spintronics: Fundamentals and Applications}, Rev. Mod. Phys. \textbf{76}, 323 (2004)
+\end{enumerate}
+
+\endinput

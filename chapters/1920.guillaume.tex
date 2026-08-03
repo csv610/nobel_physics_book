@@ -1,0 +1,62 @@
+
+\chapter{1920: Charles \'Edouard Guillaume}
+\label{ch:1920_guillaume}
+
+\nobelquote{In recognition of the service he has rendered to precision measurements in Physics by his discovery of anomalies in nickel steel alloys.}
+
+
+\section{Historical Context: The Problem of Thermal Expansion}
+\label{sec:guillaume_context}
+
+By the late 19th century, precision measurement had become essential for physics, surveying, and industry. Standard meters, pendulum clocks, and geodetic survey equipment all required dimensional stability across temperature variations. Most metals expand by $\sim \SI{1e-5}{\per\kelvin}$ to \SI{2e-5}{\per\kelvin}, causing measurement errors of $\sim \SI{0.1}{\milli\meter}$ per meter per \SI{10}{\kelvin}. Charles \'Edouard Guillaume, director of the International Bureau of Weights and Measures (BIPM) in S\`evres, sought alloys with low thermal expansion for precision metrology.
+
+\section{The Discovery: Invar and Elinvar}
+\label{sec:guillaume_discovery}
+
+\discovery{\textbf{Invar} (Fe-36\% Ni, 1896): An iron--nickel alloy with near-zero thermal expansion ($\alpha \sim \SI{1.2e-6}{\per\kelvin}$ near room temperature, compared to $\sim \SI{1.2e-5}{\per\kelvin}$ for pure iron). The coefficient is 10--20 times lower than ordinary metals over a range of \SIrange{-40}{100}{\celsius}. \textbf{Elinvar} (Fe-Ni-Cr, 1918): An alloy with near-zero temperature coefficient of the elastic modulus ($dE/dT \approx 0$), essential for precision springs and tuning forks. The invar effect arises from a balance between normal thermal expansion and magnetostrictive contraction: as temperature increases, the spontaneous volume magnetostriction decreases, compensating the lattice expansion near the Curie point ($T_c \approx \SI{230}{\celsius}$ for Fe-36\% Ni).}
+
+\section{Methodology: Dilatometry and Alloy Development}
+\label{sec:guillaume_method}
+
+\methodology{Guillaume systematically varied the composition of iron--nickel alloys, measuring thermal expansion using precision dilatometers. A dilatometer consists of a fused quartz tube containing the sample and a quartz rod that transmits length changes to a micrometer or interferometer. The sample is heated in a controlled furnace while the length change is recorded. Guillaume's key insight: the anomalous low expansion occurs near the composition where the alloy's Curie temperature passes through room temperature, and the effect depends critically on composition (Fe-36\% Ni is exactly the composition where the alloy is fully austenitic with $T_c$ just above room temperature). He also measured Young's modulus vs. temperature to develop Elinvar, finding the Cr addition raised the Curie point and stabilized the modulus.}
+
+\section{Theoretical Understanding}
+\label{sec:guillaume_theory}
+
+The invar effect is a result of volume magnetostriction. In a ferromagnet, the spontaneous magnetization $M_s(T)$ decreases with temperature, and the lattice expands both thermally and due to the magnetic volume strain $\omega_m = C M_s^2$ (where $C$ is the magnetostrictive constant). The total thermal expansion is $\alpha = \alpha_{\text{lattice}} + \alpha_{\text{magnetic}}$. Near the Curie point, $\alpha_{\text{magnetic}}$ is negative (as $M_s$ decreases, the magnetic volume contracts), partially canceling the positive lattice expansion. For Fe-36\% Ni, the cancellation is nearly perfect at room temperature. The effect is composition-sensitive because $T_c$ and $M_s$ depend on the Ni content.
+
+\section{Immediate Impact}
+\label{sec:guillaume_immediate}
+
+Invar and Elinvar transformed precision measurement. Invar measuring tapes and standard meters became the global standard for surveying and metrology. Invar pendulums made clocks nearly temperature-independent (Shortt--Synchronome clock, 1921, the most accurate pendulum clock). Elinvar springs eliminated temperature-dependent errors in watches, enabling the modern mechanical wristwatch (Rolex Oyster, 1926). The alloys were critical for geodetic surveys, submarine cable laying, and the definition of the meter bar.
+
+\section{Impact Today}
+\label{sec:guillaume_today}
+
+\impact{
+\begin{itemize}
+\item Precision instruments: Invar measuring tapes, survey wires, and geodetic equipment (GPS ground truth, deformation monitoring of bridges and dams)
+\item Shadow masks in CRT displays: Invar's thermal stability was essential for color CRT technology
+\item Thermostats and bimetallic strips: Invar combined with a high-expansion metal forms the sensing element in millions of thermostats
+\item Scientific apparatus: Invar spacers in interferometers, optical benches, and cryogenic mountings requiring dimensional stability
+\item Modern low-expansion alloys: Super Invar (Fe-32\% Ni-5\% Co) achieves $\alpha < \SI{0.5e-6}{\per\kelvin}$; Zerodur and ULE glass-ceramics (zero expansion at room temperature) are used in astronomical telescope mirrors (VLT, ELT, JWST)
+\item Precision springs: Elinvar-type alloys remain standard in mechanical watches and precision instruments
+\end{itemize}
+}
+
+\section{Legacy}
+\label{sec:guillaume_legacy}
+
+Guillaume's discovery of invar was a singular achievement in materials science. It provided one of the few Nobel Prizes in Physics awarded for an alloy composition rather than a fundamental discovery about nature. His work at BIPM established the metrological infrastructure for modern physics, and invar remains essential for any application requiring dimensional stability across temperature changes.
+
+\section{Further Reading}
+\label{sec:guillaume_refs}
+\begin{enumerate}
+\item Guillaume, C. E. (1897). Recherches sur les aciers au nickel. \textit{Comptes Rendus}, 125, 235--238.
+\item Guillaume, C. E. (1920). Invar and Elinvar. \textit{Nature}, 106, 699--702.
+\item Guillaume, C. E. (1925). \textit{La Cr\'eation du M\`etre International}. Gauthier-Villars.
+\item White, G. K. (1993). The invar problem. \textit{Journal of Magnetism and Magnetic Materials}, 127, 1--9.
+\item Wassermann, E. F. (1990). The invar problem. \textit{Journal of Magnetism and Magnetic Materials}, 84, 183--191.
+\end{enumerate}
+
+\endinput

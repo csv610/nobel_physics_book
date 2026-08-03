@@ -1,0 +1,64 @@
+
+\chapter{2023: Pierre Agostini, Ferenc Krausz, and Anne L'Huillier}
+\label{ch:2023_aghion_lhuillier}
+
+\nobelquote{For experimental methods that generate attosecond pulses of light for the study of electron dynamics in matter.}
+
+
+\section{Historical Context: Capturing Electron Motion}
+\label{sec:2023_context}
+
+By the 1980s, laser technology could produce femtosecond ($10^{-15}$\si{\second}) pulses, sufficient to observe atomic motion in molecules and chemical bond breaking. But electrons move much faster: in a hydrogen atom, the electron orbits the nucleus in $\sim \SI{150}{\atto\second}$ ($1\ \text{as} = 10^{-18}$\si{\second}). Observing electron dynamics directly required a light pulse shorter than the timescale of the motion itself -- a source of attosecond pulses. The key to achieving this was high-harmonic generation (HHG), a phenomenon where an intense femtosecond laser pulse interacting with a gas produces a comb of harmonics extending into the extreme ultraviolet (XUV) region.
+
+\section{The Discovery: Attosecond Light Pulses}
+\label{sec:2023_discovery}
+
+\discovery{\textbf{High-harmonic generation (L'Huillier, 1991)}: An intense femtosecond laser ($I \sim \SI{1e14}{\watt\per\centi\meter\squared}$) focused on a noble gas (argon, neon) produces a spectrum of odd harmonics of the fundamental frequency, extending up to a cutoff $E_{\text{cutoff}} = I_p + 3.17U_p$, where $I_p$ is the ionization potential and $U_p = e^2 E^2/(4m_e\omega^2)$ is the ponderomotive energy. L'Huillier's theoretical work (three-step model: ionization, acceleration, recombination) explained the plateau and cutoff structure, and her experiments demonstrated phase matching for coherent XUV generation.}
+
+\discovery{\textbf{Attosecond pulses (Agostini and Krausz, 2001)}: Agostini developed RABBITT (Reconstruction of Attosecond Beating By Interference of Two-photon Transitions), using a superposition of the fundamental and second harmonic to measure the relative phases of harmonics, enabling reconstruction of attosecond pulse trains. Krausz's group generated the first isolated attosecond pulse: filtering the cutoff region of the HHG spectrum with XUV multilayer mirrors produced a single \SI{650}{\atto\second} pulse in 2001. By 2017, isolated pulses as short as \SI{43}{\atto\second} were achieved.}
+
+\section{Methodology}
+\label{sec:2023_method}
+
+\methodology{Three-step model of HHG: (1) Tunnel ionization of the atom by the strong laser field. (2) The freed electron is accelerated by the oscillating electric field, gaining kinetic energy up to $3.17 U_p$. (3) When the field reverses, the electron can recombine with the parent ion, emitting an XUV photon with energy $\hbar\omega = I_p + E_{\text{kin}}$. The emission occurs every half-cycle of the laser field, producing a train of attosecond bursts.
+
+Experimental setup: Ti:sapphire CPA laser delivering $\sim \SI{1}{\milli\joule}$, $\sim \SI{25}{\femto\second}$ pulses at \SI{1}{\kilo\hertz}. Focused into a pulsed gas jet (Ar, Ne, He). Harmonics separated by XUV multilayer mirrors or thin metallic foils (Zr, Al). For isolated pulses: few-cycle driving pulse ($< \SI{5}{\femto\second}$) combined with a gating technique (polarization gating, double optical gating). Attosecond pulse characterization via attosecond streak camera: cross-correlation between XUV pulse and a near-IR field.}
+
+\section{Theoretical Understanding}
+\label{sec:2023_theory}
+
+The three-step model (Corkum, 1993; Kulander et al., 1993) is a semi-classical description. Quantum mechanically, HHG is described by the Lewenstein model: the time-dependent dipole moment $d(t) = \langle \psi(t) | -e\hat{x} | \psi(t) \rangle$ is computed from the time-dependent Schr\"odinger equation in the strong-field approximation. The cutoff law $\hbar\omega_{\text{max}} = I_p + 3.17U_p$ follows from the classical analysis: the maximum kinetic energy the electron can acquire is $3.17 U_p$. The generation of attosecond pulses relies on the fact that the harmonic emission is confined to a small fraction ($< 1/2$) of the laser period: for Ti:sapphire at \SI{800}{\nano\meter} ($T = \SI{2.67}{\femto\second}$), this gives sub-femtosecond bursts. The Fourier transform of the coherent superposition of harmonics produces attosecond pulses in the time domain.
+
+\section{Immediate Impact}
+\label{sec:2023_immediate}
+
+Attosecond pulses opened the field of attophysics: the direct observation of electron motion in atoms, molecules, and solids. Key early results included measuring the time delay in photoemission (Krausz group, 2010: $\sim \SI{21}{\atto\second}$ delay between emission from $2p$ and $2s$ shells in neon), observing charge migration in molecules, and probing electron tunneling times. The attosecond streak camera (Itatani et al., 2002) enabled complete characterization of sub-cycle electron dynamics.
+
+\section{Impact Today}
+\label{sec:2023_today}
+
+\impact{
+\begin{itemize}
+\item Electron dynamics: attosecond time-resolved photoemission from solids (band structure imaging), charge transfer in molecules, Auger decay, and tunneling delays
+\item Attosecond metrology: measurement of time delays in photoionization, Auger--Meitner decay, and inter-atomic Coulombic decay
+\item Ultrafast magnetism: demagnetization on attosecond scales (Heisenberg exchange vs. spin--orbit coupling); all-optical switching
+\item Attosecond spectroscopy: transient absorption and reflection in dielectric and semiconductor materials; lightwave electronics (petahertz-scale signal processing)
+\item XUV/X-ray free-electron lasers: attosecond pulses at XFELs (LCLS, European XFEL, SwissFEL) enable time-resolved diffraction and imaging at atomic length scales
+\end{itemize}
+}
+
+\section{Legacy}
+\label{sec:2023_legacy}
+
+Agostini, Krausz, and L'Huillier created the tools to observe electron motion on its natural timescale -- the attosecond. Their work bridges laser physics, atomic and molecular physics, condensed matter, and ultrafast chemistry. Attosecond science is now a global field with dedicated facilities (ELI-ALPS, LCLS attosecond beamline, XFEL attosecond projects). The ability to see electrons move in real time is transforming our understanding of fundamental processes in matter, from the photoelectric effect to photosynthesis to quantum computing.
+
+\section{Further Reading}
+\begin{enumerate}
+\item A. McPherson, G. Gibson, H. Jara, \emph{et al.}, \emph{Studies of multiphoton production of vacuum-ultraviolet radiation in the rare gases}, Journal of the Optical Society of America B, 4, 595 (1987)
+\item M. Ferray, A. L'Huillier, X. F. Li, L. A. Lompr\'e, G. Mainfray, and C. Manus, \emph{Multiple-harmonic conversion of 1064 nm radiation in rare gases}, Journal of Physics B: Atomic, Molecular and Optical Physics, 21, L31 (1988)
+\item P. B. Corkum, \emph{Plasma perspective on strong-field multiphoton ionization}, Physical Review Letters, 71, 1994 (1993)
+\item M. Hentschel, R. Kienberger, Ch. Spielmann, \emph{et al.}, \emph{Attosecond metrology}, Nature, 414, 509 (2001)
+\item F. Krausz and M. Ivanov, \emph{Attosecond physics}, Reviews of Modern Physics, 81, 163 (2009)
+\end{enumerate}
+
+\endinput

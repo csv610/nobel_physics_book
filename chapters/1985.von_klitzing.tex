@@ -1,0 +1,79 @@
+
+\chapter{1985: Klaus von Klitzing}
+\label{ch:1985_von_klitzing}
+
+\nobelquote{For the discovery of the quantized Hall effect.}
+
+
+\section{Historical Context: The Hall Effect and Two-Dimensional Electrons}
+\label{sec:qhe_context}
+
+The classical Hall effect, discovered by Edwin Hall in 1879, describes the transverse voltage generated when a current-carrying conductor is placed in a perpendicular magnetic field. In 1975, the development of silicon metal-oxide-semiconductor field-effect transistors (MOSFETs) enabled the study of a truly two-dimensional electron gas (2DEG) at the Si-SiO$_2$ interface. By applying a gate voltage, the electron density could be tuned continuously from depletion to accumulation. In high magnetic fields and at low temperatures, these 2D systems were expected to exhibit Shubnikov-de Haas oscillations in the longitudinal resistance and a linear Hall resistance. What von Klitzing discovered instead was a phenomenon of extraordinary precision and topological significance.
+
+\section{The Discovery: Quantized Hall Resistance}
+\label{sec:qhe_discovery}
+
+In February 1980 at the High Magnetic Field Laboratory in Grenoble, Klaus von Klitzing measured the Hall resistance of a Si MOSFET at \SI{1.5}{\kelvin} in magnetic fields up to \SI{18}{T}. Instead of the expected linear increase of $R_{xy}$ with $B$, he observed flat plateaus at specific quantized values, independent of material parameters, geometry, and measurement conditions.
+
+\discovery{\textbf{Integer Quantum Hall Effect}:
+\[
+R_{xy} = \frac{h}{e^2 \nu} = \frac{R_K}{\nu}, \quad \nu = 1, 2, 3, \dots
+\]
+where $h$ is Planck's constant, $e$ the elementary charge, and $\nu$ the filling factor (number of filled Landau levels). The von Klitzing constant $R_K = h/e^2 = \SI{25812.80745}{\ohm}$ is now a fundamental constant and, since the 2019 SI redefinition, defines the ohm exactly.
+
+On the plateaus, the longitudinal resistance $R_{xx} \to 0$, indicating dissipationless transport. The precision is staggering: $R_{xy}$ is quantized to parts in $10^9$ or better, independent of sample purity, shape, and size.}
+
+\section{Methodology: The 2D MOSFET at High Fields}
+\label{sec:qhe_method}
+
+\methodology{Von Klitzing's experiment:
+\begin{itemize}
+\item \textbf{Sample}: Si MOSFET with oxide thickness $\sim \SI{100}{\nano\meter}$, gate length and width $\sim \SI{100}{\micro\meter}$. The 2DEG forms at the Si-SiO$_2$ interface, with electron density controlled by gate voltage $V_g$.
+\item \textbf{Measurement}: Four-terminal AC measurement of both longitudinal voltage $V_{xx}$ (along the current) and Hall voltage $V_{xy}$ (transverse). Lock-in technique at $\sim \SI{10}{\hertz}$ for noise reduction.
+\item \textbf{Conditions}: Temperature \SI{1.5}{\kelvin} (liquid $^4$He), magnetic field \SI{0}{T} to \SI{18}{T} (Bitter solenoid). The carrier mobility ($\sim \SI{1}{\meter\squared\per\volt\per\second}$) was crucial.
+\end{itemize}}
+
+The quantization emerges when the Fermi level lies in the gap between Landau levels. The plateau width depends on the disorder broadening: localized states in the tails of the Landau level carry no current, while extended states at the center of each level carry the quantized Hall current exactly.
+
+\section{Theoretical Understanding: Topological Invariance}
+\label{sec:qhe_theory}
+
+The integer quantum Hall effect is a topological phenomenon. Thouless, Kohmoto, Nightingale, and den Nijs (TKNN, 1982) showed that the Hall conductance is given by:
+\[
+\sigma_{xy} = \frac{e^2}{h} \sum_n C_n
+\]
+where $C_n$ is the Chern number -- a topological invariant describing the Berry curvature integrated over the magnetic Brillouin zone. The Chern number is an integer that cannot change under continuous deformations of the system, explaining the extreme robustness and universality of the quantization. Each filled Landau level contributes $C_n = 1$, giving $\sigma_{xy} = \nu e^2/h$. This topological description won Thouless, Haldane, and Kosterlitz the 2016 Nobel Prize.
+
+\section{Immediate Impact: A New Standard and a New Field}
+\label{sec:qhe_immediate}
+
+The quantum Hall effect immediately gave the world's most precise resistance standard, replacing the previously maintained wire-wound resistors. National metrology institutes worldwide adopted QHE devices for resistance calibration. The precision of $R_K$ also provides the most accurate measurement of the fine-structure constant $\alpha^{-1} = 137.035\,999\,084(51)$ via $\alpha^{-1} = 2R_K/R_{\text{H}}$ (combined with the quantized Hall effect and the Josephson effect). The discovery also opened the field of topological condensed matter physics, showing that quantum states can be classified by topological invariants.
+
+\section{Impact Today: Topological Matter and Quantum Metrology}
+\label{sec:qhe_today}
+
+\impact{
+\begin{itemize}
+\item \textbf{Resistance standard}: The QHE defines the SI ohm: $R_K = \SI{25812.80745}{\ohm}$ exactly. Calibration services at NIST, PTB, NPL, and other metrology institutes serve industry and research worldwide.
+\item \textbf{Topological insulators}: The quantum spin Hall effect (HgTe quantum wells, 2007) and three-dimensional topological insulators (Bi$_2$Se$_3$, 2009) extend the QHE concept to zero magnetic field, with topologically protected edge states.
+\item \textbf{Fractional quantum Hall effect (FQHE)}: Discovered by Tsui, St\"ormer, and Gossard (1982, Nobel 1998) at $\nu = 1/3$, the FQHE arises from electron-electron interactions forming a Laughlin state with fractionally charged quasiparticles ($e/3$, $e/5$). The FQHE supports anyons -- particles with fractional statistics -- promising for topological quantum computing.
+\item \textbf{Graphene}: In monolayer graphene, the QHE is anomalous: plateaus appear at $\nu = \pm 2, \pm 6, \pm 10, \dots$ due to the Dirac cone dispersion and four-fold degeneracy (spin + valley). The half-integer QHE is a hallmark of massless Dirac fermions.
+\item \textbf{Quantum anomalous Hall effect}: In magnetically doped topological insulators, the QHE occurs without external magnetic field, using intrinsic magnetization to break time-reversal symmetry. This enables dissipationless edge transport at zero field.
+\end{itemize}
+}
+
+\section{Legacy}
+\label{sec:qhe_legacy}
+
+Klaus von Klitzing received the Nobel at age 42, one of the youngest physics laureates. He continued at the Max Planck Institute for Solid State Research in Stuttgart, developing precision measurements of fundamental constants. The quantum Hall effect remains the jewel of condensed matter physics: a macroscopic quantum phenomenon of such precision that it defines the unit of electrical resistance, and of such depth that it revealed the topological nature of quantum matter.
+
+\section{Further Reading}
+\begin{enumerate}
+\item von Klitzing, K., Dorda, G. \& Pepper, M. (1980). New method for high-accuracy determination of the fine-structure constant based on quantized Hall resistance. \textit{Physical Review Letters}, 45, 494--497.
+\item Thouless, D. J., Kohmoto, M., Nightingale, M. P. \& den Nijs, M. (1982). Quantized Hall conductance in a two-dimensional periodic potential. \textit{Physical Review Letters}, 49, 405--408.
+\item Laughlin, R. B. (1981). Quantized Hall conductivity in two dimensions. \textit{Physical Review B}, 23, 5632--5633.
+\item Tsui, D. C., Stormer, H. L. \& Gossard, A. C. (1982). Two-dimensional magnetotransport in the extreme quantum limit. \textit{Physical Review Letters}, 48, 1559--1562.
+\item Hasan, M. Z. \& Kane, C. L. (2010). Topological insulators. \textit{Reviews of Modern Physics}, 82, 3045--3067.
+\end{enumerate}
+
+\endinput

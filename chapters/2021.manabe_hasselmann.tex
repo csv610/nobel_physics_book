@@ -1,0 +1,53 @@
+
+\chapter{2021: Syukuro Manabe and Klaus Hasselmann}
+\label{ch:2021_manabe_hasselmann}
+
+\nobelquote{For the physical modelling of Earth's climate, quantifying variability and reliably predicting global warming.}
+
+
+\section{Historical Context}
+By the mid-20th century, climate science needed to understand the Earth's radiation balance and predict the effects of rising CO$_2$, while statistical physics wrestled with disordered systems. Both problems involved systems with many interacting degrees of freedom, nonlinear feedbacks, and emergent behavior.
+
+\section{The Discovery}
+\discovery{
+\textbf{Manabe -- climate modeling (1967):} Developed the first radiative-convective equilibrium model of the atmosphere, balancing solar absorption, infrared emission, and convective heat transport. His 1967 model predicted that doubling atmospheric CO$_2$ would warm the Earth's surface by $\sim \SI{2}{\kelvin}$ -- remarkably close to current best estimates. He then built the first coupled ocean--atmosphere general circulation model (GCM, 1975), predicted polar amplification and stratospheric cooling.
+
+\textbf{Hasselmann -- stochastic climate model (1976):} Weather is fast, chaotic noise ($\eta(t)$) that drives slow climate variables (temperature $T$) via an Ornstein--Uhlenbeck process: $C \frac{dT}{dt} = -\lambda T + F(t) + \eta(t)$. Climate variability (red spectrum) arises naturally from integrating white-noise weather. Hasselmann also developed ``fingerprint'' detection methods to attribute observed warming to anthropogenic causes.
+}
+
+\section{Methodology}
+\methodology{
+\textbf{Manabe}: Radiative transfer: line-by-line integration of absorption bands (CO$_2$, H$_2$O, O$_3$) using laboratory spectroscopy data (HITRAN). Convective adjustment: when the lapse rate exceeds the moist adiabatic lapse rate ($\sim \SI{6.5}{\kelvin\per\kilo\meter}$), the atmosphere is re-mixed. The GFDL GCM solved the primitive equations on a staggered Arakawa grid with realistic topography, ocean heat transport, and sea ice.
+
+\textbf{Hasselmann}: Stochastic differential equations: climate system = slow component + fast component (weather noise). Power spectrum $P(f) \propto 1/f^2$ (red noise) for the slow variables. Optimal fingerprinting: $y = X\beta + \nu$ where $y$ is observed climate change, $X$ is the model-predicted response pattern, $\beta$ is the scaling factor, and $\nu$ is natural variability.
+}
+
+\section{Theoretical Understanding}
+Manabe showed that a few physical principles (radiative balance, convective adjustment) can predict global climate. Hasselmann formalized how fast random fluctuations drive slow systematic changes -- a pattern found throughout nature.
+
+\section{Immediate Impact}
+Manabe's models became the foundation of all modern climate GCMs. Hasselmann's fingerprinting methods are the basis for detection and attribution in IPCC reports. The IPCC Assessment Reports built directly on their framework.
+
+\section{Impact Today}
+\impact{
+\begin{itemize}
+\item IPCC AR6 projections consistent with Manabe's \SI{2}{\kelvin} sensitivity estimate
+\item Attribution: Hasselmann's methods used for extreme events -- heatwaves, floods, droughts
+\item CMIP6 models include biogeochemistry (carbon cycle, aerosol interactions)
+\item Climate policy informed by their modeling framework
+\end{itemize}
+}
+
+\section{Legacy}
+Manabe and Hasselmann demonstrated that the physicist's approach can solve problems of planetary scale. Manabe's climate models have shaped international policy (IPCC, UNFCCC, Paris Agreement). Hasselmann's detection methods provided the scientific basis for attributing climate change to human activity.
+
+\section{Further Reading}
+\begin{enumerate}
+\item S. Manabe and R. T. Wetherald, \emph{Thermal equilibrium of the atmosphere with a given distribution of relative humidity}, Journal of the Atmospheric Sciences, 24, 241 (1967)
+\item S. Manabe and K. Bryan, \emph{Climate and the ocean circulation}, Monthly Weather Review, 97, 739 (1969)
+\item K. Hasselmann, \emph{Stochastic climate models. Part I. Theory}, Tellus, 28, 473 (1976)
+\item K. Hasselmann, \emph{On the signal-to-noise problem in atmospheric response studies}, in \emph{Meteorology of Tropical Oceans}, ed. D. B. Shaw, Royal Meteorological Society, 251 (1979)
+\item T. F. Stocker, D. Qin, G.-K. Plattner, \emph{et al.}, \emph{Climate Change 2013: The Physical Science Basis. Contribution of Working Group I to the Fifth Assessment Report of the Intergovernmental Panel on Climate Change}, Cambridge University Press (2013)
+\end{enumerate}
+
+\endinput
