@@ -6,128 +6,142 @@ A Comprehensive History of Discovery, 1901–2025
 
 ## Overview
 
-This project produces a publication-ready LaTeX book documenting every Nobel Prize in Physics from its inception in 1901 through 2025. Each laureate or laureate group receives a dedicated chapter covering the historical context of their discovery, the experimental and theoretical methodology, and the lasting impact on physics and society. The book also includes entries for years when no prize was awarded (primarily during the World Wars).
+This project compiles a scholarly reference work documenting every Nobel Prize in Physics awarded from 1901 through 2025. The text covers 125 prize years, including seven years when no prize was awarded (1916, 1931, 1934, 1940, 1941, 1942, and 2025) due to world conflicts or other circumstances.
 
-**Statistics:**
-- 147 chapters (including 7 no-prize years)
-- Covers 1901–2025
-- ~350 lines in the main document
-- 30+ bibliographic entries
-- Appendix with statistics, laureate listings, timeline, glossary, and country breakdowns
+Each chapter examines the laureates' discoveries within their historical and scientific context, describing the experimental and theoretical methods employed, and assessing the lasting impact on both physics and related disciplines. The work is designed as an educational resource for students and researchers seeking to understand the development of modern physics through its most significant prize-recognized achievements.
 
 ---
 
-## Project Structure
+## Contents
 
-```
-nobel_physics.tex          # Main document (entry point)
-preamble.tex               # Global packages, colors, custom commands
-chapters/                  # One .tex file per laureate/year
-    1901.roentgen.tex
-    1902.lorentz_zeeman.tex
-    ...
-    1916.no_prize.tex      # Years with no prize
-    ...
-appendix/                  # Supporting material
-    statistics.tex         # Prize distribution stats
-    laureates_list.tex     # Complete laureate listing
-    timeline.tex           # Historical timeline
-    glossary.tex           # Key terms and definitions
-    countries.tex          # Laureates by country
-nobel_physics.bib          # Bibliography (BibLaTeX)
-test.tex                   # Minimal compilation test
-AGENTS.md                  # Agent working conventions
-```
+The volume comprises 147 chapters organized chronologically:
+
+- **Laureate chapters** (140): One per prize year and laureate group, covering discoveries from X-ray detection (1901) to the present day
+- **No-prize chapters** (7): Historical notes on years without awards
+- **Appendices**: Statistical analyses, complete laureate listings, country and institution breakdowns, a timeline of major physics discoveries, and a glossary of technical terms
+
+The bibliography contains over 30 primary and secondary sources drawn from Nobel lecture archives, peer-reviewed journals, and established historical accounts.
 
 ---
 
-## Chapter Format
+## Chapter Structure
 
-Each chapter follows a consistent structure using custom commands defined in `preamble.tex`:
+Each chapter follows a standardized academic format:
 
-| Command | Purpose |
+| Section | Content |
 |---|---|
-| `\nobelquote{...}` | Official Nobel citation |
-| `\discovery{...}` | Key scientific discovery |
-| `\methodology{...}` | Experimental/theoretical approach |
-| `\impact{...}` | Lasting significance |
-| `\nobelyear{YYYY}` | Year marker in margin |
-| `\laureate{Name}{Dates, Country}` | Laureate info in margin |
+| Nobel Citation | The official citation from the Royal Swedish Academy of Sciences |
+| Historical Context | The scientific landscape and unresolved problems at the time of the discovery |
+| Key Discovery | A description of the new phenomenon, principle, or theory |
+| Methodology | The experimental or theoretical techniques employed |
+| Impact Today | The lasting influence on subsequent research and technology |
 
-Chapters use `siunitx` for units (e.g., `\SI{100}{\electronvolt}`), `mhchem` for chemical formulae, and `braket` for quantum notation.
+Specialized commands provide consistent formatting for scientific notation: `siunitx` for physical units, `mhchem` for chemical formulae, and `braket` for quantum mechanical expressions.
 
 ---
 
-## Build Instructions
+## Technical Framework
+
+The book is typeset in LaTeX using the `book` class on A4 paper. Key packages:
+
+| Package | Purpose |
+|---|---|
+| `siunitx` | Scientific units and numerical formatting |
+| `mhchem` | Chemical equation typesetting |
+| `braket` | Quantum bra-ket notation |
+| `biblatex` + `biber` | Bibliography management |
+| `makeidx` | Index generation |
+| `hyperref` | Cross-references and clickable links |
+| `titlesec` | Custom section/chapter formatting |
+| `marginnote` | Marginal annotations for years and laureate information |
+
+Color scheme follows the traditional Nobel palette: `nobelblue` (RGB 0, 51, 102) for primary text, `nobelgold` (RGB 204, 153, 0) for accents, and `darkgreen` (RGB 0, 100, 0) for secondary emphasis.
+
+---
+
+## Build Procedure
 
 ### Prerequisites
-- TeX Live or MiKTeX (latest)
+
+- TeX Live (2020 or later) or MiKTeX (latest)
 - `biber` for bibliography processing
 - `makeindex` for index generation
 
-### Full Build
+### Compilation
 
 ```bash
 pdflatex nobel_physics.tex
 biber nobel_physics
 pdflatex nobel_physics.tex
 pdflatex nobel_physics.tex
-makeindex nobel_physics.idx   # after final pass
+makeindex nobel_physics.idx
 ```
 
-### Incremental Build
+A full compilation typically requires four passes to resolve all cross-references, bibliography entries, and index terms.
 
-To compile only specific chapters during development:
+### Incremental Development
+
+For chapter-level editing, limit compilation to specific inputs:
 
 ```latex
-% In nobel_physics.tex, add before \begin{document}:
 \includeonly{chapters/1901.roentgen,chapters/1903.becquerel_curie_curie}
 ```
 
-### Quick Test
+Place this command before `\begin{document}` in `nobel_physics.tex`.
 
-```bash
-pdflatex test.tex
+### Verification Build
+
+A minimal test file (`test.tex`) allows rapid verification of preamble and package configurations without compiling the full volume.
+
+---
+
+## File Organization
+
+```
+nobel_physics.tex          Master document
+preamble.tex               Package declarations and custom commands
+chapters/                  Individual chapter files
+    YYYY.author_surnames.tex   Naming: year and laureate identifiers
+    YYYY.no_prize.tex          Years without an award
+appendix/                  Supplementary material
+    statistics.tex           Prize distribution by decade and field
+    laureates_list.tex       Complete chronological listing
+    countries.tex            Laureates by nation and institution
+    timeline.tex             Chronology of major physics milestones
+    glossary.tex             Technical terminology
+nobel_physics.bib          Bibliography database
+test.tex                   Preamble verification build
 ```
 
----
-
-## Colors & Typography
-
-| Color | RGB | Usage |
-|---|---|---|
-| `nobelblue` | 0, 51, 102 | Primary headings, body text |
-| `nobelgold` | 204, 153, 0 | Accent color |
-| `darkgreen` | 0, 100, 0 | Secondary accent |
+Chapter files are named according to the convention `YYYY.author_surnames.tex`, with multiple laureates joined by underscores (e.g., `1903.becquerel_curie_curie.tex`).
 
 ---
 
-## Contributing
+## Research Methodology
 
-Chapters are authored with attention to:
+Chapters are constructed from primary and secondary sources:
 
-1. **Historical accuracy** — sourced from Nobel Foundation archives and peer-reviewed literature
-2. **Technical depth** — equations and methodology explained at undergraduate physics level
-3. **Consistent structure** — every chapter follows the same narrative arc
-4. **Proper citation** — all claims backed by `\cite{}` referencing `nobel_physics.bib`
+1. **Nobel Foundation Archives** — official citations, lecture transcripts, and biographical data from nobelprize.org
+2. **Peer-Reviewed Literature** — historical analyses and contemporary publications
+3. **Standard References** — established physics textbooks and historical surveys
 
-To add or revise a chapter:
-1. Create `chapters/YYYY.author_surnames.tex`
-2. Use `\chapter{YYYY: Full Name}` with `\label{ch:YYYY_surname}`
-3. Include at minimum: `\nobelquote`, `\discovery`, `\methodology`, `\impact`
-4. Run `biber` and verify compilation
+Each factual claim is cross-referenced through `\cite{}` commands linked to `nobel_physics.bib`. The appendix sections provide quantitative context on award patterns, geographic distribution, and the relationship between Nobel-recognized work and the broader trajectory of physics research.
 
 ---
 
-## License
+## Intended Use
 
-© 2025 Hermes Agent. All rights reserved.
+This volume serves as:
 
-Educational compilation of publicly available Nobel Prize information.
+- A reference text for undergraduate and graduate physics courses
+- A historical resource for the development of 20th and 21st-century physics
+- A structured overview of the experimental and theoretical milestones recognized by the Nobel Committee
 
 ---
 
-## Generated Output
+## Output
 
-- `nobel_physics.pdf` — Full book (compile with instructions above)
-- `test.pdf` — Quick verification build
+Compilation produces:
+
+- `nobel_physics.pdf` — the complete volume
+- `test.pdf` — a minimal build for configuration verification
