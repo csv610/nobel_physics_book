@@ -2,8 +2,6 @@
 
 A Comprehensive History of Discovery, 1901–2025
 
-Compiled by Hermes Agent
-
 ---
 
 ## Overview
@@ -106,7 +104,7 @@ pdflatex test.tex
 
 ## Contributing
 
-This project was generated and maintained by Hermes Agent. Chapters are authored with attention to:
+Chapters are authored with attention to:
 
 1. **Historical accuracy** — sourced from Nobel Foundation archives and peer-reviewed literature
 2. **Technical depth** — equations and methodology explained at undergraduate physics level
