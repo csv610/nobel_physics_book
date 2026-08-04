@@ -40,26 +40,7 @@ Specialized commands provide consistent formatting for scientific notation: `siu
 
 ---
 
-## Technical Framework
-
-The book is typeset in LaTeX using the `book` class on A4 paper. Key packages:
-
-| Package | Purpose |
-|---|---|
-| `siunitx` | Scientific units and numerical formatting |
-| `mhchem` | Chemical equation typesetting |
-| `braket` | Quantum bra-ket notation |
-| `biblatex` + `biber` | Bibliography management |
-| `makeidx` | Index generation |
-| `hyperref` | Cross-references and clickable links |
-| `titlesec` | Custom section/chapter formatting |
-| `marginnote` | Marginal annotations for years and laureate information |
-
-Color scheme follows the traditional Nobel palette: `nobelblue` (RGB 0, 51, 102) for primary text, `nobelgold` (RGB 204, 153, 0) for accents, and `darkgreen` (RGB 0, 100, 0) for secondary emphasis.
-
----
-
-## Build Procedure
+## File Organization
 
 ### Prerequisites
 
