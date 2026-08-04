@@ -40,7 +40,7 @@ Specialized commands provide consistent formatting for scientific notation: `siu
 
 ---
 
-## File Organization
+## Build Procedure
 
 ### Prerequisites
 
