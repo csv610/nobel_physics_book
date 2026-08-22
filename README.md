@@ -85,7 +85,7 @@ chapters/                  Individual chapter files
     YYYY.author_surnames.tex   Naming: year and laureate identifiers
     YYYY.no_prize.tex          Years without an award
 appendix/                  Supplementary material
-    statistics.tex           Prize distribution by decade and field
+    stats.tex                Prize statistics by country and institution
     laureates_list.tex       Complete chronological listing
     countries.tex            Laureates by nation and institution
     timeline.tex             Chronology of major physics milestones
