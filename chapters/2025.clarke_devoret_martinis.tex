@@ -1,0 +1,80 @@
+\chapter{2025: John Clarke, Michel H. Devoret, and John M. Martinis}
+\label{ch:2025_clarke_devoret_martinis}
+
+\nobelquote{For the discovery of macroscopic quantum mechanical tunnelling and energy quantisation in an electric circuit.}\cite{nobel:official}
+
+
+\section{Historical Context: Quantum Mechanics on the Macroscopic Scale}
+\label{sec:2025_context}
+
+Since the inception of quantum mechanics, a central question in physics had been whether quantum mechanical laws apply strictly to microscopic particles---such as photons, electrons, and atoms---or whether collective, macroscopic degrees of freedom in an electrical circuit could also behave according to the laws of quantum mechanics. In the early 1980s, Anthony Leggett formulated the theoretical framework for macroscopic quantum phenomena, posing the question of whether a variable describing billions of electrons could exhibit quantum tunneling and discrete energy eigenstates.
+
+Superconducting circuits containing Josephson junctions offered the ideal testbed. In a current-biased Josephson junction, the phase difference $\theta$ across the junction behaves as a single collective coordinate describing the relative phase of two macroscopic superconducting condensates. Classical physics predicted that at low temperatures, the phase particle remains trapped in a potential well unless thermally activated over the barrier. Demonstrating that $\theta$ can escape by quantum tunneling and that its bound states inside the well are quantized became one of the holy grails of condensed matter physics.
+
+\section{The Discoveries: Macroscopic Quantum Tunneling and Quantized Energy Levels}
+\label{sec:2025_discovery}
+
+In a landmark series of experiments conducted at the University of California, Berkeley in 1985, John Clarke, postdoctoral researcher Michel H. Devoret, and graduate student John M. Martinis demonstrated that a macroscopic electrical circuit obeys quantum mechanics.
+
+\discovery{\textbf{Macroscopic Quantum Tunneling (MQT)}: In a current-biased Josephson junction, the escape rate $\Gamma$ of the phase $\theta$ out of the zero-voltage potential well becomes temperature-independent below a crossover temperature $T^* \approx \hbar \omega_p / 2\pi k_B$ (where $\omega_p$ is the Josephson plasma frequency). The measured escape rates matched the quantum tunneling rate predicted by the WKB approximation:
+\begin{equation}
+\Gamma_{\text{MQT}} \approx \frac{\omega_p}{2\pi} \left(864 \pi \frac{\Delta U}{\hbar \omega_p}\right)^{1/2} \exp\left(-\frac{36}{5}\frac{\Delta U}{\hbar \omega_p}\right)
+\end{equation}
+This established that a macroscopic coordinate describing $10^{10}$ Cooper pairs undergoes quantum tunneling as a single degree of freedom.}
+
+\discovery{\textbf{Energy Level Quantization in an Electrical Circuit}: By applying microwave radiation to the junction, Clarke, Devoret, and Martinis observed resonant enhancement of the escape rate when the microwave frequency $h\nu$ matched the energy difference between discrete, quantized bound states in the potential well:
+\begin{equation}
+h\nu = E_{n+1} - E_n
+\end{equation}
+This provided the first direct spectroscopic proof that an electrical circuit large enough to be held in the hand possesses discrete, quantized energy levels.}
+
+\section{Methodology: Sub-Kelvin Precision and Microwave Spectroscopy}
+\label{sec:2025_method}
+
+\methodology{The experimental apparatus combined several pioneering innovations:
+\begin{itemize}
+\item \textbf{Dilution refrigeration}: Junctions were cooled to temperatures as low as \SI{18}{\milli\kelvin} to suppress thermal activation ($\Gamma_{\text{th}} \propto e^{-\Delta U/k_B T}$) well below the quantum tunneling rate.
+\item \textbf{Low-noise electrical isolation}: Elaborate copper-powder microwave filters and cryogenic shielding eliminated external electromagnetic noise that could simulate quantum escape.
+\item \textbf{Current-biased Josephson junctions}: High-quality $\text{Nb-AlO}_x\text{-Nb}$ and lead-alloy junctions with well-characterized capacitance $C$ and critical current $I_0$.
+\item \textbf{Resonant microwave spectroscopy}: Irradiating the junction with microwaves of frequency \SIrange{2}{10}{\giga\hertz} while monitoring switching into the voltage state with sub-microsecond time resolution.
+\end{itemize}}
+
+\section{Theoretical Understanding}
+\label{sec:2025_theory}
+
+The dynamics of a current-biased Josephson junction are described by the Resistively and Capacitively Shunted Junction (RCSJ) model, isomorphic to the motion of a particle of mass $M = C(\hbar / 2e)^2$ moving in a tilted washboard potential:
+\begin{equation}
+U(\theta) = -E_J \cos\theta - \frac{\hbar I}{2e}\theta
+\end{equation}
+where $E_J = \hbar I_0 / 2e$ is the Josephson coupling energy and $I$ is the bias current. When $I < I_0$, the potential exhibits metastable local minima separated by a barrier height $\Delta U \approx \frac{4\sqrt{2}}{3} E_J (1 - I/I_0)^{3/2}$. 
+
+At finite temperatures, the particle can escape over the barrier classically via thermal fluctuations with escape rate $\Gamma \sim \exp(-\Delta U / k_B T)$. Below the crossover temperature $T^*$, quantum tunneling through the barrier dominates. Furthermore, the small oscillations of $\theta$ near the bottom of a well correspond to plasma oscillations with frequency $\omega_p = \sqrt{2e I_0 / \hbar C} (1 - I^2/I_0^2)^{1/4}$. The quantum Hamiltonian is that of an anharmonic oscillator with discrete energy eigenstates $E_n$.
+
+\section{Immediate Impact}
+\label{sec:2025_immediate}
+
+The 1985 Berkeley experiments settled decades of philosophical debate: quantum mechanics is not restricted to atomic dimensions, but governs collective degrees of freedom whenever dissipation and thermal noise are sufficiently suppressed. The demonstrations stimulated rapid theoretical development by Caldeira, Leggett, and others on quantum dissipation, decoherence, and macroscopic realism.
+
+\section{Impact Today}
+\label{sec:2025_today}
+
+\impact{
+\begin{itemize}
+\item \textbf{Superconducting quantum bits}: The quantized energy levels of Josephson junctions form the foundation for modern superconducting qubits, including the transmon, fluxonium, and phase qubits used in quantum computing platforms (IBM, Google, Rigetti).
+\item \textbf{Circuit Quantum Electrodynamics (cQED)}: Coupling superconducting artificial atoms to microwave resonators enabled cavity QED physics on a chip.
+\item \textbf{Quantum-limited metrology}: Josephson parametric amplifiers (JPAs) and travelling-wave parametric amplifiers (TWPAs) provide quantum-limited readout of microwave signals.
+\item \textbf{Quantum supremacy and fault-tolerance}: Martinis went on to lead the team that demonstrated quantum computational advantage on a 53-qubit superconducting processor, while Devoret pioneered quantum error correction and fluxonium qubits.
+\end{itemize}
+}
+
+\section{Legacy}
+
+The work of John Clarke, Michel Devoret, and John Martinis transformed the Josephson junction from a sensitive electronic detector into an engineered quantum system. By proving that circuits could be quantized and manipulated like artificial atoms, they founded the field of circuit quantum electrodynamics and laid the experimental foundations of modern quantum information technology.
+
+\section{Further Reading}
+
+\begin{itemize}
+\item J. M. Martinis, M. H. Devoret, and J. Clarke, \emph{Energy-Level Quantization in the Zero-Voltage State of a Current-Biased Josephson Junction}, Phys. Rev. Lett. \textbf{55}, 1543 (1985).
+\item M. H. Devoret, J. M. Martinis, and J. Clarke, \emph{Measurements of Macroscopic Quantum Tunneling out of the Zero-Voltage State of a Current-Biased Josephson Junction}, Phys. Rev. Lett. \textbf{55}, 1908 (1985).
+\item J. Clarke, A. N. Cleland, M. H. Devoret, D. Esteve, and J. M. Martinis, \emph{Quantum Mechanics of a Macroscopic Variable: The Phase Difference of a Josephson Junction}, Science \textbf{239}, 992 (1988).
+\end{itemize}

@@ -6,7 +6,7 @@ A Comprehensive History of Discovery, 1901–2025
 
 ## Overview
 
-This project compiles a scholarly reference work documenting every Nobel Prize in Physics awarded from 1901 through 2025. The text covers 125 prize years, including seven years when no prize was awarded (1916, 1931, 1934, 1940, 1941, 1942, and 2025) due to world conflicts or other circumstances.
+This project compiles a scholarly reference work documenting every Nobel Prize in Physics awarded from 1901 through 2025. The text covers 125 prize years, including six years when no prize was awarded (1916, 1931, 1934, 1940, 1941, and 1942) due to world conflicts.
 
 Each chapter examines the laureates' discoveries within their historical and scientific context, describing the experimental and theoretical methods employed, and assessing the lasting impact on both physics and related disciplines. The work is designed as an educational resource for students and researchers seeking to understand the development of modern physics through its most significant prize-recognized achievements.
 
@@ -14,10 +14,10 @@ Each chapter examines the laureates' discoveries within their historical and sci
 
 ## Contents
 
-The volume comprises 147 chapters organized chronologically:
+The volume comprises 146 chapters organized chronologically:
 
 - **Laureate chapters** (140): One per prize year and laureate group, covering discoveries from X-ray detection (1901) to the present day
-- **No-prize chapters** (7): Historical notes on years without awards
+- **No-prize chapters** (6): Historical notes on years without awards
 - **Appendices**: Statistical analyses, complete laureate listings, country and institution breakdowns, a timeline of major physics discoveries, and a glossary of technical terms
 
 The bibliography contains over 30 primary and secondary sources drawn from Nobel lecture archives, peer-reviewed journals, and established historical accounts.
