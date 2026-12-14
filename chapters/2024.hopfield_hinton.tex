@@ -2,7 +2,7 @@
 \chapter{2024: John Hopfield and Geoffrey Hinton}
 \label{ch:2024_hopfield_hinton}
 
-\nobelquote{For foundational discoveries and inventions that enable machine learning with artificial neural networks.}\cite{nobel:lectures8}
+\nobelquote{For foundational discoveries and inventions that enable machine learning with artificial neural networks.}\cite{nobel:physics2024}
 
 
 \section{Historical Context: The Physics of Computation}
@@ -13,7 +13,7 @@ The idea that physical systems could compute dates back to the earliest days of 
 \section{The Discoveries}
 \label{sec:2024_discovery}
 
-\discovery{\textbf{Hopfield network (1982)}: A recurrent neural network with symmetric weights $W_{ij} = W_{ji}$ and binary neurons $s_i \in \{\pm 1\}$. The dynamics minimize an energy function $E = -\frac{1}{2}\sum_{ij} W_{ij} s_i s_j + \sum_i \theta_i s_i$, converging to fixed points (attractors) that correspond to stored memories. The network functions as content-addressable memory: given a partial or corrupted input, it converges to the closest stored pattern. The storage capacity scales as $\alpha N$ with $\alpha \approx 0.14N$ for random patterns.}
+\discovery{\textbf{Hopfield network (1982)}: A recurrent neural network with symmetric weights $W_{ij} = W_{ji}$ and binary neurons $s_i \in \{\pm 1\}$. The dynamics minimize an energy function $E = -\frac{1}{2}\sum_{ij} W_{ij} s_i s_j + \sum_i \theta_i s_i$, converging to fixed points (attractors) that can represent stored memories. The network functions as content-addressable memory: given a partial or corrupted input, it can retrieve a stored pattern. For the standard random-pattern model, the critical storage load is about $\alpha_c = p/N \approx 0.138$, so the number of retrievable random patterns is approximately $0.138N$ in the large-network limit.}
 
 \discovery{\textbf{Boltzmann machine (Hinton \& Sejnowski, 1985)}: A stochastic generalization of the Hopfield network with hidden units. Update rule uses the Boltzmann distribution $P(s_i = \pm 1) = 1/(1+e^{-\Delta E_i/T})$. Learning via gradient of log-likelihood $\Delta W_{ij} \propto \langle s_i s_j \rangle_{\text{data}} - \langle s_i s_j \rangle_{\text{model}}$, approximated by contrastive divergence.
 
@@ -29,7 +29,7 @@ The idea that physical systems could compute dates back to the earliest days of 
 \section{Theoretical Understanding}
 \label{sec:2024_theory}
 
-Connectionism -- the idea that intelligence emerges from the collective behavior of simple processing units -- is grounded in statistical physics. The Hopfield network showed that memory is an emergent property of a dynamical system with an energy landscape. The Boltzmann machine extended this to probabilistic computation and learning. Backpropagation provides a biologically plausible (though debated) credit assignment mechanism. Deep learning's success derives from hierarchical representations: each layer learns increasingly abstract features. The universal approximation theorem states that a feedforward network with one hidden layer can approximate any continuous function. Modern deep learning relies on scaling: larger networks, more data, and massively parallel hardware (GPUs, TPUs) enable emergent capabilities in large language models and vision systems.
+Connectionism -- the idea that intelligence emerges from the collective behavior of simple processing units -- is grounded in statistical physics. The Hopfield network showed that memory is an emergent property of a dynamical system with an energy landscape. The Boltzmann machine extended this to probabilistic computation and learning. Backpropagation provides an efficient way to assign error signals through multilayer networks; whether biological brains use a closely analogous mechanism remains debated. Deep learning often builds hierarchical representations, with layers learning features at different levels of abstraction. Under standard assumptions on the activation function and over compact domains, a feedforward network with one hidden layer can approximate continuous functions. Modern systems combine large datasets, multilayer architectures, and parallel hardware, with capabilities and limitations that continue to change.
 
 \section{Immediate Impact}
 \label{sec:2024_immediate}
@@ -41,11 +41,11 @@ Hopfield's 1982 paper reinvigorated neural network research after Minsky and Pap
 
 \impact{
 \begin{itemize}
-\item Large language models: GPT-4, Claude, Llama, Gemini -- transformers with hundreds of billions of parameters trained on Internet-scale data. Capabilities include reasoning, translation, code generation, scientific analysis
-\item Computer vision: CNNs, Vision Transformers (ViT), stable diffusion, DALL-E, Sora -- image classification, segmentation, generation, and video synthesis at human or superhuman level
-\item Scientific AI: AlphaFold (protein folding), GNoME (materials discovery), climate prediction (FourCastNet, GraphCast), particle physics (trigger/analysis at LHC)
-\item Hardware: NVIDIA GPUs (H100, B200), Google TPUs, Apple Neural Engine, neuromorphic chips (Intel Loihi, IBM TrueNorth)
-\item Mathematics: Hopfield network and Boltzmann machine formalism used in combinatorial optimization (TSP, graph partitioning), constraint satisfaction, and probabilistic inference
+\item Language systems: Transformer-based neural networks support text classification, translation, summarization, question answering, and code generation. Their training data, parameter counts, and capabilities vary by system and are not always public.
+\item Computer vision: Convolutional and transformer-based networks support image classification, object detection, segmentation, and image generation; performance depends on the task and evaluation data.
+\item Scientific applications: Neural networks are used in protein-structure prediction, materials screening, weather forecasting, and particle-physics data analysis, alongside established computational and experimental methods.
+\item Computing infrastructure: Specialized GPUs, tensor-processing units, and other accelerators make training and running large neural networks more practical.
+\item Mathematical methods: Hopfield networks and Boltzmann machines connect neural computation with associative memory, probabilistic inference, and some optimization problems.
 \item Societal impact: generative AI, AI safety and alignment, regulation (EU AI Act, US Executive Order), economic transformation and labor market disruption
 \end{itemize}
 }
@@ -53,7 +53,7 @@ Hopfield's 1982 paper reinvigorated neural network research after Minsky and Pap
 \section{Legacy}
 \label{sec:2024_legacy}
 
-Hopfield and Hinton transformed our understanding of what computation means, showing that the tools of statistical physics can explain how networks of simple units can learn, remember, and reason. The 2024 Nobel Prize in Physics recognized that neural networks and deep learning now touch every aspect of science and society. Hopfield's energy-based models and Hinton's learning algorithms underpin the AI revolution that is reshaping medicine, science, industry, and daily life -- a remarkable example of how fundamental physics insights can lead to transformative technology.
+Hopfield showed how a network's collective dynamics can support associative memory, while Hinton helped develop stochastic neural networks and methods for training multilayer systems. Their work connected statistical physics with learning and computation. The 2024 Nobel Prize recognized foundational discoveries and inventions that enable machine learning with artificial neural networks, illustrating how concepts from physics can contribute to a field that now spans science, engineering, and society.
 
 \section{Further Reading}
 \begin{enumerate}

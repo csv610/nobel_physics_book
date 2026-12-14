@@ -2,7 +2,7 @@
 \chapter{2009: Willard Boyle and George Smith}
 \label{ch:2009_boyle_smith}
 
-\nobelquote{For the invention of an imaging semiconductor circuit -- the CCD sensor.}\cite{nobel:lectures8}
+\nobelquote{For the invention of an imaging semiconductor circuit -- the CCD sensor.}\cite{nobel:physics2009}
 
 
 \section{Historical Context}
@@ -10,19 +10,19 @@ In the early 1960s, the growing demand for compact, durable, and reliable imagin
 
 \section{The Discovery}
 \discovery{
-At Bell Labs, Willard Boyle and George Smith invented the charge-coupled device. A CCD is an array of closely spaced metal-oxide-semiconductor (MOS) capacitors. When photons create electron--hole pairs in the semiconductor, minority carriers accumulate in potential wells under biased electrodes. By sequentially changing the voltages on the electrodes, the charge packets are transferred along the array to a readout amplifier. The device thus acts simultaneously as an imager and an analog shift register. The first CCD was a simple linear array with $8 \times 8$ pixels.
+At Bell Labs in 1969, Willard Boyle and George Smith conceived the charge-coupled device (CCD), first as a way to store and transfer charge in a semiconductor. A CCD uses an array of closely spaced metal--oxide--semiconductor gates. When light creates electron--hole pairs, charge collects in potential wells under the gates; changing the gate voltages moves the packets along the array to a readout. The first working devices demonstrated charge transfer as a shift register. Imaging applications followed as the technology developed, so the original concept should not be confused with a finished camera sensor.
 }
 
 \section{Methodology}
 \methodology{
-The CCD uses a buried-channel architecture with $\text{SiO}_2$ and $\text{Si}_3\text{N}_4$ layers for charge transfer efficiency exceeding $99.999\%$ per step. The charge capacity $Q = C_{\text{ox}} (V_G - V_{\text{th}})$ depends on gate capacitance and voltage swing. Transfer inefficiency $\varepsilon$ accumulates over $N$ transfers as $\text{CTE} = (1-\varepsilon)^N$, requiring $\varepsilon \sim 10^{-5}$ for large arrays.
+The early CCD was a surface-channel device: charge packets moved near the silicon--oxide interface under a sequence of clocked gate voltages. Interface traps limited transfer efficiency, motivating later improvements such as buried-channel designs, which moved the charge away from the surface. In an imaging CCD, incident photons create charge packets in the wells; the packets are shifted row by row to a serial register and then to an amplifier. Charge-transfer efficiency matters because even small losses accumulate over many transfers.
 }
 
 \section{Theoretical Understanding}
-CCD charge transfer relies on the physics of MOS capacitors. When a positive voltage is applied to the gate, the underlying silicon enters deep depletion, creating a potential well for electrons. Photon-generated electrons accumulate in these wells. Three-phase clocking transfers charge along the array by sequentially moving the potential minimum.
+CCD charge transfer relies on the electrostatics of MOS gates. Gate voltages create and move potential wells in the semiconductor, where photo-generated charge is stored. In a three-phase design, overlapping clock voltages move each packet through successive wells toward the readout register. Later architectures improved sensitivity, noise, and transfer efficiency, making CCDs valuable for low-light imaging as well as ordinary photography.
 
 \section{Immediate Impact}
-The CCD replaced photographic film in professional astronomy (Hubble Space Telescope) and became the foundation of digital photography.
+CCDs enabled sensitive electronic imaging in fields including astronomy, scientific measurement, and digital photography. The Hubble Space Telescope used CCD-based instruments to record images, while later consumer cameras adopted both CCD and CMOS sensor technologies.
 
 \section{Impact Today}
 \impact{
@@ -35,7 +35,7 @@ The CCD replaced photographic film in professional astronomy (Hubble Space Teles
 }
 
 \section{Legacy}
-Boyle and Smith's CCD revolutionized how humanity captures and shares images. From the deepest astronomical observations to everyday smartphone photography, CCD and its CMOS descendants have transformed science, communications, and daily life.
+Boyle and Smith's device established charge transfer as a practical way to read out semiconductor images. Continued engineering by researchers and manufacturers turned the CCD into a sensitive imaging technology; CMOS sensors later became common in consumer cameras and phones. The development from laboratory device to ubiquitous image sensor depended on this broader community of work.
 
 \section{Further Reading}
 \begin{enumerate}
